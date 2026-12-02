@@ -1,0 +1,68 @@
+{
+  "cases": 2000,
+  "events": 14158,
+  "activities": 12,
+  "variants": 23,
+  "happy_path_pct": 60.6,
+  "first_time_right_pct": 66.6,
+  "median_throughput_days": 20.8,
+  "p90_throughput_days": 29.9,
+  "maverick_pct": 7.8,
+  "maverick_pct_services": 16.3,
+  "invoice_block_pct": 24.1,
+  "price_change_pct": 11.8,
+  "approval_reject_pct": 10.8,
+  "partial_delivery_pct": 8.7,
+  "median_throughput_blocked_days": 23.0,
+  "median_throughput_not_blocked_days": 20.0,
+  "paid_within_discount_pct": 88.1,
+  "discount_missed_eur": 41622,
+  "discount_missed_due_to_blocks_eur": 30020,
+  "approval_median_h_small": 25.8,
+  "approval_median_h_large": 72.2,
+  "approval_median_h_august": 90.8,
+  "approval_median_h_other_months": 44.6,
+  "top_block_suppliers": {
+    "S13": 40.7,
+    "S07": 40.3,
+    "S21": 38.4
+  },
+  "block_rate_other_suppliers_pct": 21.9,
+  "top_bottlenecks": [
+    {
+      "from": "Receive Invoice",
+      "to": "Pay Invoice",
+      "cases": 1518,
+      "median_wait_days": 7.0,
+      "total_wait_days": 11235
+    },
+    {
+      "from": "Create Purchase Order",
+      "to": "Receive Goods",
+      "cases": 1607,
+      "median_wait_days": 5.7,
+      "total_wait_days": 9320
+    },
+    {
+      "from": "Receive Goods",
+      "to": "Receive Invoice",
+      "cases": 2000,
+      "median_wait_days": 2.1,
+      "total_wait_days": 5087
+    },
+    {
+      "from": "Create Purchase Requisition",
+      "to": "Approve Purchase Requisition",
+      "cases": 1628,
+      "median_wait_days": 1.3,
+      "total_wait_days": 3511
+    },
+    {
+      "from": "Clear Invoice Block",
+      "to": "Pay Invoice",
+      "cases": 482,
+      "median_wait_days": 6.2,
+      "total_wait_days": 3234
+    }
+  ]
+}

@@ -1,0 +1,2001 @@
+case_id,department,category,supplier,amount_eur
+PO00001,IT,Services,S22,13727.47
+PO00002,Maintenance,Raw material,S16,21035.52
+PO00003,IT,Services,S03,21307.69
+PO00004,Marketing,Services,S15,19406.83
+PO00005,IT,Raw material,S20,4071.1
+PO00006,Marketing,Spare parts,S02,1234.52
+PO00007,Marketing,Spare parts,S04,1453.47
+PO00008,IT,Services,S04,26988.66
+PO00009,Maintenance,Office,S16,268.19
+PO00010,Maintenance,Services,S19,5445.25
+PO00011,Production,Raw material,S18,20494.86
+PO00012,Production,Spare parts,S22,3182.1
+PO00013,Logistics,Services,S24,24680.49
+PO00014,Maintenance,Raw material,S13,15596.31
+PO00015,Maintenance,Services,S25,27176.94
+PO00016,Production,Spare parts,S18,1641.96
+PO00017,Marketing,Raw material,S15,18691.46
+PO00018,Marketing,Services,S06,15272.44
+PO00019,Marketing,Spare parts,S17,1630.17
+PO00020,Maintenance,Services,S25,4207.06
+PO00021,Logistics,Services,S08,7918.03
+PO00022,IT,Office,S02,508.66
+PO00023,Marketing,Spare parts,S14,2396.47
+PO00024,Logistics,IT hardware,S01,5097.09
+PO00025,Logistics,Office,S13,740.79
+PO00026,Marketing,Office,S04,329.2
+PO00027,IT,Services,S17,29719.33
+PO00028,IT,Services,S17,19490.07
+PO00029,IT,IT hardware,S01,3073.85
+PO00030,Logistics,Services,S02,26137.24
+PO00031,IT,Raw material,S14,14775.62
+PO00032,Marketing,Spare parts,S17,3603.41
+PO00033,Logistics,Office,S19,575.66
+PO00034,Maintenance,Raw material,S06,22630.93
+PO00035,Maintenance,Services,S07,27174.07
+PO00036,Maintenance,Spare parts,S08,206.31
+PO00037,Marketing,Raw material,S22,12597.7
+PO00038,Logistics,IT hardware,S23,2859.78
+PO00039,Marketing,Raw material,S19,5806.22
+PO00040,Logistics,Office,S05,452.15
+PO00041,Marketing,IT hardware,S25,11497.12
+PO00042,Marketing,Services,S10,26472.61
+PO00043,Production,IT hardware,S16,6432.53
+PO00044,Production,Spare parts,S02,1185.87
+PO00045,Logistics,Raw material,S12,7824.88
+PO00046,Logistics,Spare parts,S18,1131.98
+PO00047,Logistics,Spare parts,S04,3822.18
+PO00048,Logistics,Spare parts,S17,3218.94
+PO00049,Marketing,Spare parts,S12,2959.48
+PO00050,Maintenance,Spare parts,S11,3006.34
+PO00051,Production,IT hardware,S22,2375.76
+PO00052,IT,Office,S10,507.67
+PO00053,Logistics,Spare parts,S16,1112.86
+PO00054,Maintenance,Spare parts,S05,3994.72
+PO00055,Logistics,Office,S01,799.57
+PO00056,Logistics,Raw material,S08,5531.09
+PO00057,IT,Spare parts,S07,3003.63
+PO00058,Maintenance,Spare parts,S05,1693.09
+PO00059,Logistics,Spare parts,S03,3080.06
+PO00060,Production,Raw material,S06,17629.12
+PO00061,Maintenance,Raw material,S25,21604.79
+PO00062,Marketing,IT hardware,S11,5700.76
+PO00063,Logistics,Services,S06,12283.8
+PO00064,IT,Raw material,S24,20092.94
+PO00065,Marketing,IT hardware,S16,14741.09
+PO00066,Production,Spare parts,S13,567.88
+PO00067,Production,Raw material,S23,14302.66
+PO00068,IT,Office,S11,778.85
+PO00069,Production,Spare parts,S22,3757.47
+PO00070,IT,Services,S05,16673.82
+PO00071,IT,IT hardware,S25,1237.09
+PO00072,IT,Services,S02,15667.11
+PO00073,Marketing,Spare parts,S10,760.22
+PO00074,Logistics,Spare parts,S19,1115.52
+PO00075,IT,Spare parts,S11,2078.4
+PO00076,IT,Raw material,S06,5905.4
+PO00077,Maintenance,Office,S01,248.45
+PO00078,Marketing,Spare parts,S22,2021.78
+PO00079,Marketing,Office,S07,652.04
+PO00080,Production,Raw material,S24,19959.28
+PO00081,IT,Spare parts,S09,916.41
+PO00082,Maintenance,Office,S20,275.99
+PO00083,Logistics,Raw material,S09,2625.19
+PO00084,Maintenance,Raw material,S04,6870.76
+PO00085,Logistics,Services,S18,10575.84
+PO00086,Marketing,Raw material,S17,17951.43
+PO00087,Maintenance,Spare parts,S13,3702.4
+PO00088,IT,Spare parts,S04,3086.64
+PO00089,Maintenance,Office,S14,202.9
+PO00090,IT,Spare parts,S05,683.46
+PO00091,Marketing,Raw material,S23,20463.3
+PO00092,IT,IT hardware,S21,11761.4
+PO00093,Logistics,IT hardware,S13,9413.68
+PO00094,IT,Office,S16,231.27
+PO00095,Maintenance,Raw material,S18,22357.14
+PO00096,IT,IT hardware,S16,816.56
+PO00097,Production,Services,S12,10393.14
+PO00098,Marketing,Office,S08,189.86
+PO00099,IT,Spare parts,S13,348.12
+PO00100,Logistics,Raw material,S03,2909.88
+PO00101,Production,Spare parts,S20,3140.97
+PO00102,Maintenance,Spare parts,S02,1815.39
+PO00103,Maintenance,Office,S05,678.6
+PO00104,IT,Raw material,S07,23552.18
+PO00105,IT,Raw material,S22,22662.63
+PO00106,Maintenance,Raw material,S16,8023.62
+PO00107,Logistics,Spare parts,S21,2949.04
+PO00108,IT,Office,S16,581.14
+PO00109,Production,Raw material,S20,6014.35
+PO00110,Maintenance,Spare parts,S22,2821.1
+PO00111,IT,Spare parts,S03,3568.07
+PO00112,Production,Raw material,S02,2198.2
+PO00113,Marketing,Raw material,S19,14785.18
+PO00114,Logistics,Raw material,S16,17912.48
+PO00115,Production,IT hardware,S09,8985.27
+PO00116,Logistics,IT hardware,S08,9074.76
+PO00117,Logistics,Spare parts,S21,3135.52
+PO00118,Logistics,Spare parts,S12,2640.81
+PO00119,IT,Services,S14,19307.29
+PO00120,Maintenance,Raw material,S13,14496.11
+PO00121,Maintenance,Spare parts,S18,2555.68
+PO00122,Maintenance,Office,S10,116.55
+PO00123,IT,Raw material,S14,21800.38
+PO00124,Maintenance,Raw material,S10,20927.53
+PO00125,Logistics,Raw material,S18,21336.01
+PO00126,Production,Office,S15,165.12
+PO00127,Production,Services,S12,21577.19
+PO00128,Maintenance,Services,S04,23756.56
+PO00129,Marketing,Raw material,S01,7181.84
+PO00130,Logistics,IT hardware,S25,12696.24
+PO00131,Production,Spare parts,S18,3376.28
+PO00132,Marketing,Raw material,S06,22084.52
+PO00133,Logistics,Raw material,S14,20687.88
+PO00134,Marketing,Raw material,S10,19652.67
+PO00135,Marketing,Office,S16,77.17
+PO00136,Production,Raw material,S10,23651.44
+PO00137,Maintenance,IT hardware,S22,10713.75
+PO00138,Marketing,Raw material,S01,7626.42
+PO00139,Logistics,Raw material,S18,7702.78
+PO00140,Maintenance,IT hardware,S18,10795.01
+PO00141,Marketing,Raw material,S03,24522.59
+PO00142,IT,Spare parts,S12,3020.86
+PO00143,IT,IT hardware,S06,6005.93
+PO00144,Marketing,IT hardware,S04,6907.57
+PO00145,Maintenance,IT hardware,S06,4375.85
+PO00146,Production,Raw material,S18,24065.72
+PO00147,Marketing,Spare parts,S02,1925.88
+PO00148,Maintenance,Office,S01,187.84
+PO00149,Logistics,Raw material,S08,15895.09
+PO00150,Maintenance,IT hardware,S19,9894.22
+PO00151,Marketing,Services,S16,11289.26
+PO00152,Maintenance,Office,S07,263.65
+PO00153,Production,Raw material,S03,20492.03
+PO00154,Production,Spare parts,S09,2226.76
+PO00155,IT,Raw material,S08,23677.71
+PO00156,Production,Raw material,S07,2602.63
+PO00157,IT,IT hardware,S22,10170.95
+PO00158,Logistics,Raw material,S14,17760.69
+PO00159,IT,Raw material,S02,13756.98
+PO00160,Logistics,Spare parts,S15,226.92
+PO00161,IT,Services,S10,1194.76
+PO00162,Maintenance,IT hardware,S18,6911.15
+PO00163,Logistics,Spare parts,S11,3445.97
+PO00164,IT,Raw material,S21,14497.08
+PO00165,Maintenance,Raw material,S23,8982.4
+PO00166,IT,Office,S13,517.02
+PO00167,IT,Raw material,S04,19141.47
+PO00168,Maintenance,Raw material,S25,13527.81
+PO00169,IT,Spare parts,S17,3374.95
+PO00170,Marketing,Raw material,S19,3191.52
+PO00171,Maintenance,IT hardware,S11,3986.87
+PO00172,Marketing,Spare parts,S03,900.99
+PO00173,IT,Services,S19,29775.17
+PO00174,Marketing,IT hardware,S25,2925.72
+PO00175,Marketing,Spare parts,S12,3054.99
+PO00176,Marketing,Spare parts,S02,2876.94
+PO00177,IT,IT hardware,S17,9969.81
+PO00178,Marketing,Services,S11,23286.99
+PO00179,IT,IT hardware,S23,14406.98
+PO00180,Marketing,Raw material,S12,16262.59
+PO00181,IT,Raw material,S13,17256.25
+PO00182,Maintenance,Spare parts,S10,3488.64
+PO00183,Logistics,IT hardware,S18,7897.41
+PO00184,Production,Services,S15,2999.23
+PO00185,Marketing,Raw material,S06,3756.32
+PO00186,IT,Spare parts,S11,3437.1
+PO00187,IT,Raw material,S11,6447.86
+PO00188,Logistics,Spare parts,S18,3063.3
+PO00189,Logistics,Office,S19,577.74
+PO00190,Marketing,Spare parts,S09,1603.99
+PO00191,IT,IT hardware,S08,13625.29
+PO00192,Maintenance,Office,S02,164.42
+PO00193,Marketing,Spare parts,S11,2002.78
+PO00194,Production,Spare parts,S07,2627.27
+PO00195,Production,Raw material,S02,5080.06
+PO00196,Marketing,Services,S02,6511.77
+PO00197,IT,Raw material,S11,14803.17
+PO00198,Marketing,Raw material,S21,6502.75
+PO00199,Production,Services,S01,23999.3
+PO00200,Production,Office,S03,503.56
+PO00201,IT,Services,S20,8499.11
+PO00202,Logistics,Services,S24,27690.51
+PO00203,Logistics,Raw material,S15,17086.92
+PO00204,Production,IT hardware,S11,2960.61
+PO00205,Maintenance,IT hardware,S14,5710.42
+PO00206,Logistics,Services,S01,16506.78
+PO00207,Maintenance,Raw material,S09,8816.91
+PO00208,Marketing,Spare parts,S04,1470.24
+PO00209,Maintenance,IT hardware,S24,1087.23
+PO00210,Marketing,Office,S03,797.1
+PO00211,Maintenance,IT hardware,S22,7978.09
+PO00212,Marketing,Raw material,S20,14667.45
+PO00213,Production,Raw material,S22,19160.4
+PO00214,Logistics,Raw material,S23,20891.61
+PO00215,IT,Spare parts,S23,890.9
+PO00216,Maintenance,Raw material,S12,5128.63
+PO00217,Production,Spare parts,S05,2821.06
+PO00218,Logistics,IT hardware,S11,13788.28
+PO00219,Maintenance,Services,S09,29910.37
+PO00220,Maintenance,Spare parts,S02,835.96
+PO00221,Maintenance,Services,S02,8519.26
+PO00222,Production,Raw material,S10,14185.41
+PO00223,Logistics,Raw material,S24,12271.37
+PO00224,IT,Spare parts,S19,3402.07
+PO00225,Logistics,Raw material,S14,13513.96
+PO00226,IT,Raw material,S01,5588.19
+PO00227,Logistics,Raw material,S04,13624.15
+PO00228,Maintenance,Raw material,S20,15727.26
+PO00229,IT,IT hardware,S04,13251.8
+PO00230,IT,Raw material,S22,19427.48
+PO00231,Maintenance,Office,S03,232.24
+PO00232,Production,Raw material,S20,9147.03
+PO00233,Maintenance,Raw material,S20,17247.34
+PO00234,Maintenance,IT hardware,S15,6842.95
+PO00235,Logistics,Raw material,S20,22343.84
+PO00236,Maintenance,IT hardware,S14,1304.55
+PO00237,Maintenance,Services,S11,6059.4
+PO00238,IT,Office,S21,472.44
+PO00239,Marketing,Raw material,S16,13641.41
+PO00240,Maintenance,Office,S15,412.5
+PO00241,Logistics,Spare parts,S16,2922.45
+PO00242,IT,Raw material,S23,14200.93
+PO00243,Logistics,Raw material,S23,3683.16
+PO00244,Production,Raw material,S06,6438.41
+PO00245,IT,Spare parts,S03,965.53
+PO00246,Logistics,Raw material,S22,9541.26
+PO00247,Production,Raw material,S16,20054.12
+PO00248,Logistics,Office,S25,270.91
+PO00249,Maintenance,Spare parts,S19,3110.19
+PO00250,IT,IT hardware,S23,3454.82
+PO00251,Marketing,Spare parts,S13,752.28
+PO00252,IT,Raw material,S12,6387.5
+PO00253,IT,Raw material,S21,7209.63
+PO00254,Production,Services,S16,27907.31
+PO00255,Production,Spare parts,S15,222.23
+PO00256,Logistics,IT hardware,S06,2360.23
+PO00257,IT,Office,S06,279.69
+PO00258,Production,Spare parts,S06,1148.32
+PO00259,Marketing,Raw material,S14,24121.76
+PO00260,Marketing,Office,S17,235.34
+PO00261,IT,Spare parts,S11,2532.11
+PO00262,IT,Services,S18,2366.62
+PO00263,Marketing,IT hardware,S03,4307.3
+PO00264,Marketing,Raw material,S20,22973.05
+PO00265,IT,Services,S21,11731.44
+PO00266,Logistics,Services,S21,3819.17
+PO00267,Logistics,Services,S08,2866.27
+PO00268,Maintenance,Office,S18,335.56
+PO00269,Marketing,Office,S09,608.48
+PO00270,Marketing,Office,S05,795.76
+PO00271,Marketing,Spare parts,S16,1772.94
+PO00272,IT,Spare parts,S18,1758.19
+PO00273,Logistics,Spare parts,S02,1998.77
+PO00274,IT,Raw material,S18,16858.27
+PO00275,Marketing,Office,S10,419.37
+PO00276,IT,IT hardware,S08,9541.17
+PO00277,Marketing,Raw material,S21,20846.19
+PO00278,IT,Services,S07,2080.97
+PO00279,Marketing,Raw material,S16,16279.87
+PO00280,Marketing,Office,S03,412.45
+PO00281,Production,Services,S10,25859.97
+PO00282,Production,Raw material,S12,10478.3
+PO00283,IT,Spare parts,S04,1841.02
+PO00284,Logistics,Raw material,S02,23127.47
+PO00285,Logistics,Spare parts,S09,1117.73
+PO00286,IT,Raw material,S12,10801.08
+PO00287,Production,Raw material,S21,9571.45
+PO00288,IT,Raw material,S02,12379.45
+PO00289,Logistics,Spare parts,S11,1611.71
+PO00290,Maintenance,Spare parts,S14,2093.63
+PO00291,Maintenance,Spare parts,S12,1384.08
+PO00292,Production,Spare parts,S08,1556.67
+PO00293,Maintenance,Services,S20,2720.6
+PO00294,Maintenance,IT hardware,S11,4543.48
+PO00295,Logistics,Spare parts,S13,2884.66
+PO00296,Logistics,Services,S23,26317.9
+PO00297,Logistics,Spare parts,S22,690.39
+PO00298,Logistics,IT hardware,S16,11420.08
+PO00299,IT,Raw material,S16,18657.58
+PO00300,Production,Raw material,S12,11084.92
+PO00301,Maintenance,Spare parts,S20,2798.11
+PO00302,Maintenance,Raw material,S16,18927.54
+PO00303,Maintenance,IT hardware,S25,797.87
+PO00304,IT,Raw material,S23,15541.44
+PO00305,Marketing,Office,S02,578.48
+PO00306,Production,Office,S21,230.21
+PO00307,Logistics,IT hardware,S23,8220.96
+PO00308,Logistics,Office,S20,311.81
+PO00309,Production,Office,S01,233.67
+PO00310,Maintenance,Raw material,S20,18156.34
+PO00311,Production,Spare parts,S04,1632.29
+PO00312,Production,Spare parts,S04,2795.6
+PO00313,IT,Spare parts,S19,1261.87
+PO00314,Maintenance,IT hardware,S21,9588.21
+PO00315,Maintenance,IT hardware,S09,11991.42
+PO00316,Logistics,Services,S13,14799.07
+PO00317,IT,Services,S07,22989.42
+PO00318,Maintenance,Raw material,S05,13541.51
+PO00319,Production,IT hardware,S23,14759.01
+PO00320,Production,Raw material,S10,22832.41
+PO00321,Production,IT hardware,S03,6267.73
+PO00322,Marketing,Services,S10,29632.86
+PO00323,Marketing,Spare parts,S07,3904.09
+PO00324,Marketing,IT hardware,S01,10895.43
+PO00325,Logistics,Raw material,S05,20876.37
+PO00326,Logistics,Office,S05,499.0
+PO00327,Logistics,IT hardware,S01,13545.54
+PO00328,Logistics,Raw material,S11,10490.28
+PO00329,Maintenance,Spare parts,S12,3227.3
+PO00330,Logistics,Services,S17,23301.99
+PO00331,Maintenance,Raw material,S20,16992.67
+PO00332,IT,IT hardware,S06,2471.56
+PO00333,Marketing,Services,S10,22583.94
+PO00334,Maintenance,Spare parts,S03,221.78
+PO00335,Marketing,Office,S18,578.6
+PO00336,Production,Spare parts,S13,715.38
+PO00337,Production,Office,S05,709.32
+PO00338,Marketing,Spare parts,S15,3468.09
+PO00339,Logistics,Raw material,S22,15208.24
+PO00340,IT,Spare parts,S08,1669.93
+PO00341,IT,Raw material,S06,11806.12
+PO00342,IT,Raw material,S24,5625.87
+PO00343,Logistics,Raw material,S14,21327.85
+PO00344,Logistics,Services,S09,16583.21
+PO00345,Maintenance,Raw material,S04,6549.5
+PO00346,Maintenance,Raw material,S23,23075.97
+PO00347,IT,Raw material,S24,22842.96
+PO00348,Maintenance,Raw material,S07,20179.51
+PO00349,IT,IT hardware,S08,8405.09
+PO00350,Maintenance,Office,S21,430.63
+PO00351,Production,Office,S02,735.53
+PO00352,Logistics,Services,S25,17079.33
+PO00353,Production,Office,S02,633.96
+PO00354,Maintenance,Spare parts,S05,409.86
+PO00355,Marketing,Office,S18,295.37
+PO00356,Logistics,Spare parts,S17,3967.65
+PO00357,Marketing,Office,S21,67.85
+PO00358,Maintenance,Services,S06,13353.77
+PO00359,Marketing,IT hardware,S17,2704.52
+PO00360,IT,Office,S24,686.55
+PO00361,Logistics,Office,S11,563.04
+PO00362,Logistics,Raw material,S16,11485.89
+PO00363,Marketing,Raw material,S14,14743.64
+PO00364,Production,IT hardware,S07,5394.42
+PO00365,Production,Raw material,S19,21356.54
+PO00366,Production,IT hardware,S25,11769.77
+PO00367,Logistics,Spare parts,S18,1564.1
+PO00368,Logistics,IT hardware,S21,6217.0
+PO00369,Maintenance,IT hardware,S19,4138.15
+PO00370,IT,Services,S22,15798.33
+PO00371,Marketing,Office,S20,779.63
+PO00372,IT,Spare parts,S22,3298.3
+PO00373,IT,Spare parts,S23,1670.66
+PO00374,Maintenance,Services,S19,27357.35
+PO00375,Marketing,Raw material,S25,12329.9
+PO00376,Marketing,Raw material,S02,9800.22
+PO00377,Marketing,Services,S24,4679.12
+PO00378,Production,Services,S11,8493.84
+PO00379,Marketing,Spare parts,S15,2178.13
+PO00380,Maintenance,Office,S06,567.51
+PO00381,Logistics,Raw material,S23,23265.63
+PO00382,Marketing,Raw material,S22,3447.18
+PO00383,Maintenance,Office,S25,132.67
+PO00384,IT,Raw material,S01,19468.24
+PO00385,IT,Office,S12,291.08
+PO00386,Maintenance,Raw material,S25,9923.41
+PO00387,Production,Office,S20,279.37
+PO00388,Maintenance,Raw material,S21,17753.54
+PO00389,Production,Raw material,S05,22597.45
+PO00390,Production,Spare parts,S04,2087.43
+PO00391,Marketing,Office,S11,646.82
+PO00392,Production,Office,S09,692.62
+PO00393,Marketing,Office,S18,179.13
+PO00394,IT,IT hardware,S17,13828.87
+PO00395,Marketing,Raw material,S14,21019.96
+PO00396,Production,IT hardware,S07,3983.75
+PO00397,Maintenance,Services,S18,24805.13
+PO00398,IT,IT hardware,S18,12087.88
+PO00399,IT,Office,S17,443.43
+PO00400,Production,IT hardware,S02,6690.25
+PO00401,Marketing,IT hardware,S21,10446.99
+PO00402,Marketing,Spare parts,S05,2240.89
+PO00403,Production,Raw material,S15,13292.54
+PO00404,Marketing,IT hardware,S18,11754.84
+PO00405,IT,Raw material,S09,9904.43
+PO00406,IT,Services,S24,15696.15
+PO00407,Logistics,IT hardware,S18,6321.5
+PO00408,Marketing,IT hardware,S11,6278.9
+PO00409,IT,IT hardware,S09,10059.33
+PO00410,Logistics,Services,S23,27374.58
+PO00411,IT,IT hardware,S15,1807.86
+PO00412,Maintenance,Spare parts,S04,769.78
+PO00413,Production,Spare parts,S08,3524.07
+PO00414,Production,Services,S05,8097.12
+PO00415,IT,Raw material,S07,10476.32
+PO00416,IT,IT hardware,S01,4578.18
+PO00417,IT,Raw material,S09,13526.38
+PO00418,Production,Services,S08,2639.57
+PO00419,Logistics,Spare parts,S05,3551.79
+PO00420,Logistics,IT hardware,S16,6182.92
+PO00421,Maintenance,IT hardware,S02,5727.02
+PO00422,Marketing,Services,S14,25853.31
+PO00423,Maintenance,Spare parts,S22,1570.35
+PO00424,Maintenance,Spare parts,S07,2025.41
+PO00425,Production,IT hardware,S20,14420.3
+PO00426,Production,Office,S17,220.85
+PO00427,Logistics,Office,S15,558.98
+PO00428,IT,Raw material,S19,11221.31
+PO00429,Production,Spare parts,S01,1538.66
+PO00430,Marketing,Raw material,S23,20992.7
+PO00431,Maintenance,Services,S09,23560.28
+PO00432,Production,IT hardware,S02,9212.7
+PO00433,Production,Office,S03,577.55
+PO00434,Marketing,Raw material,S05,15141.2
+PO00435,IT,Spare parts,S22,404.54
+PO00436,Production,IT hardware,S20,7935.07
+PO00437,Marketing,Spare parts,S01,3726.34
+PO00438,Logistics,IT hardware,S17,8114.89
+PO00439,IT,Raw material,S09,2788.57
+PO00440,IT,IT hardware,S18,14250.64
+PO00441,Production,Raw material,S04,8295.71
+PO00442,Maintenance,Office,S11,347.5
+PO00443,Production,IT hardware,S07,6825.76
+PO00444,Production,Raw material,S16,14454.14
+PO00445,Production,Office,S16,136.28
+PO00446,Production,IT hardware,S17,2245.97
+PO00447,Logistics,Office,S13,527.98
+PO00448,IT,IT hardware,S06,9679.89
+PO00449,Logistics,Raw material,S09,9398.79
+PO00450,Logistics,Spare parts,S21,3428.94
+PO00451,Marketing,Raw material,S13,24232.91
+PO00452,Logistics,Services,S14,2683.15
+PO00453,Logistics,Office,S17,648.89
+PO00454,Production,IT hardware,S08,10062.93
+PO00455,Maintenance,Services,S24,9466.36
+PO00456,Marketing,Spare parts,S19,2711.16
+PO00457,Production,IT hardware,S19,10482.15
+PO00458,Logistics,Office,S22,422.13
+PO00459,IT,IT hardware,S10,12604.77
+PO00460,Logistics,Office,S11,93.52
+PO00461,Maintenance,Office,S15,611.24
+PO00462,Logistics,Raw material,S13,18388.46
+PO00463,Logistics,Services,S19,15747.74
+PO00464,Production,Spare parts,S15,216.91
+PO00465,Logistics,Services,S25,3727.76
+PO00466,Maintenance,Spare parts,S13,1308.6
+PO00467,Logistics,Raw material,S12,9334.1
+PO00468,Production,Raw material,S05,23290.9
+PO00469,Marketing,Services,S01,1036.94
+PO00470,IT,Raw material,S07,19148.12
+PO00471,Maintenance,IT hardware,S22,1024.97
+PO00472,Production,Spare parts,S14,3782.79
+PO00473,Marketing,Raw material,S09,20984.04
+PO00474,Logistics,Office,S23,669.8
+PO00475,Production,Raw material,S17,23817.38
+PO00476,Production,Spare parts,S15,210.52
+PO00477,Marketing,Services,S13,6136.87
+PO00478,Production,Office,S25,677.56
+PO00479,Maintenance,Office,S06,553.48
+PO00480,Maintenance,Office,S15,233.75
+PO00481,Logistics,Spare parts,S21,1051.06
+PO00482,Marketing,Services,S01,29295.29
+PO00483,Marketing,IT hardware,S06,1618.21
+PO00484,Maintenance,Services,S02,23139.37
+PO00485,Production,Raw material,S20,6622.32
+PO00486,Maintenance,Spare parts,S01,2521.17
+PO00487,Maintenance,Spare parts,S20,3602.1
+PO00488,Production,Raw material,S10,7423.89
+PO00489,Logistics,Office,S07,527.28
+PO00490,Marketing,Spare parts,S06,3174.31
+PO00491,Logistics,Raw material,S05,10011.82
+PO00492,Marketing,Office,S14,345.54
+PO00493,IT,Services,S11,20647.52
+PO00494,IT,Raw material,S02,12867.52
+PO00495,Production,Spare parts,S14,3649.12
+PO00496,Maintenance,Spare parts,S09,3302.01
+PO00497,Logistics,IT hardware,S01,4776.87
+PO00498,Marketing,Services,S13,26325.19
+PO00499,IT,IT hardware,S17,9860.57
+PO00500,Production,Raw material,S10,12659.71
+PO00501,IT,Spare parts,S19,3390.71
+PO00502,Maintenance,Office,S19,407.41
+PO00503,IT,IT hardware,S05,3156.72
+PO00504,Marketing,Raw material,S19,3647.76
+PO00505,Marketing,Raw material,S07,18666.52
+PO00506,IT,Spare parts,S20,1685.89
+PO00507,Maintenance,Services,S10,25979.55
+PO00508,Maintenance,Spare parts,S06,1132.26
+PO00509,Maintenance,Raw material,S14,6189.28
+PO00510,Logistics,Office,S13,664.17
+PO00511,Logistics,Spare parts,S21,3788.04
+PO00512,Maintenance,Raw material,S11,4713.47
+PO00513,Production,IT hardware,S23,5412.98
+PO00514,Maintenance,Raw material,S13,21007.21
+PO00515,Marketing,Spare parts,S07,1605.07
+PO00516,Production,Office,S22,137.97
+PO00517,Logistics,Raw material,S10,17596.58
+PO00518,Production,Raw material,S08,11776.52
+PO00519,Maintenance,Office,S24,635.78
+PO00520,Production,Office,S08,188.61
+PO00521,Production,Office,S05,499.82
+PO00522,Production,IT hardware,S01,9356.48
+PO00523,Production,Raw material,S24,5586.76
+PO00524,Logistics,Raw material,S14,20992.2
+PO00525,IT,Spare parts,S20,391.92
+PO00526,Maintenance,Spare parts,S19,1364.29
+PO00527,Maintenance,Services,S06,19623.07
+PO00528,IT,Raw material,S09,10082.3
+PO00529,Maintenance,Spare parts,S18,943.7
+PO00530,Production,Office,S21,178.77
+PO00531,Marketing,Raw material,S09,8718.91
+PO00532,Logistics,Spare parts,S02,914.24
+PO00533,Marketing,Raw material,S04,22390.03
+PO00534,Marketing,Services,S10,28850.98
+PO00535,Marketing,Raw material,S20,21714.26
+PO00536,Logistics,Office,S08,276.29
+PO00537,IT,Raw material,S16,21801.15
+PO00538,Marketing,Services,S18,11533.36
+PO00539,Production,Spare parts,S18,1932.7
+PO00540,Production,Spare parts,S25,3489.41
+PO00541,Marketing,Office,S03,192.66
+PO00542,Logistics,Spare parts,S15,2750.06
+PO00543,Marketing,Services,S14,13236.06
+PO00544,Production,Spare parts,S12,2624.77
+PO00545,IT,Raw material,S17,15709.13
+PO00546,Logistics,IT hardware,S02,9404.28
+PO00547,Logistics,Raw material,S10,21733.36
+PO00548,Maintenance,IT hardware,S20,10197.57
+PO00549,Marketing,Spare parts,S02,3804.7
+PO00550,Maintenance,Services,S17,20550.94
+PO00551,Logistics,Raw material,S17,12811.09
+PO00552,Maintenance,Services,S05,15881.11
+PO00553,Marketing,IT hardware,S20,5596.35
+PO00554,Maintenance,Office,S20,130.64
+PO00555,Production,Services,S23,18917.47
+PO00556,Marketing,Services,S02,21771.19
+PO00557,Marketing,Spare parts,S22,1865.29
+PO00558,Marketing,Services,S24,7568.03
+PO00559,Maintenance,Office,S21,550.1
+PO00560,Logistics,Office,S02,622.77
+PO00561,IT,Raw material,S20,16387.43
+PO00562,Production,Spare parts,S03,2134.76
+PO00563,Production,Office,S16,625.16
+PO00564,Logistics,IT hardware,S17,9328.61
+PO00565,IT,Raw material,S25,23790.5
+PO00566,IT,Raw material,S02,10927.14
+PO00567,Production,Spare parts,S23,1869.74
+PO00568,Maintenance,Services,S19,25730.52
+PO00569,IT,Raw material,S01,7119.95
+PO00570,Logistics,Office,S09,471.07
+PO00571,Production,Raw material,S02,3070.25
+PO00572,Logistics,Office,S10,304.41
+PO00573,Production,Spare parts,S01,915.44
+PO00574,Maintenance,IT hardware,S16,4400.26
+PO00575,Logistics,Raw material,S13,22104.66
+PO00576,Marketing,Raw material,S05,2279.74
+PO00577,Production,Spare parts,S02,3102.36
+PO00578,IT,IT hardware,S23,14506.36
+PO00579,Marketing,Spare parts,S01,567.27
+PO00580,Maintenance,Office,S24,220.84
+PO00581,Maintenance,IT hardware,S17,10490.2
+PO00582,Production,Raw material,S23,7015.44
+PO00583,Maintenance,Spare parts,S06,593.91
+PO00584,Production,Spare parts,S03,2299.26
+PO00585,Logistics,Raw material,S19,9810.17
+PO00586,IT,Raw material,S03,6106.52
+PO00587,Production,Office,S06,167.82
+PO00588,Marketing,Services,S08,17936.45
+PO00589,Maintenance,Raw material,S06,11824.15
+PO00590,Maintenance,Raw material,S04,23242.83
+PO00591,Maintenance,IT hardware,S23,11396.43
+PO00592,Logistics,Services,S15,12549.3
+PO00593,IT,Spare parts,S09,3790.57
+PO00594,Maintenance,Raw material,S14,8848.9
+PO00595,Production,Raw material,S09,9601.68
+PO00596,IT,Raw material,S19,16529.88
+PO00597,IT,Services,S01,20227.4
+PO00598,Logistics,Spare parts,S15,3986.83
+PO00599,Production,Office,S05,230.82
+PO00600,Maintenance,Raw material,S08,17812.41
+PO00601,Logistics,Services,S15,23790.29
+PO00602,IT,Raw material,S25,16580.18
+PO00603,Maintenance,Raw material,S06,13865.81
+PO00604,Production,Spare parts,S09,435.37
+PO00605,Production,Spare parts,S05,1681.92
+PO00606,IT,IT hardware,S09,14809.31
+PO00607,Maintenance,Office,S21,516.16
+PO00608,Production,Office,S01,312.5
+PO00609,Production,Raw material,S08,21836.02
+PO00610,Marketing,Services,S11,4679.54
+PO00611,Logistics,Raw material,S16,16263.01
+PO00612,Marketing,Raw material,S12,13740.73
+PO00613,Marketing,Spare parts,S06,1974.27
+PO00614,Logistics,Raw material,S16,4177.76
+PO00615,Maintenance,Office,S18,452.35
+PO00616,Logistics,Spare parts,S14,2620.72
+PO00617,Production,Raw material,S25,23176.89
+PO00618,Marketing,Spare parts,S23,2566.52
+PO00619,IT,Raw material,S17,13822.83
+PO00620,Marketing,Raw material,S25,19900.89
+PO00621,Logistics,Services,S23,22415.96
+PO00622,Logistics,Office,S06,730.62
+PO00623,Marketing,Office,S13,153.65
+PO00624,Logistics,Spare parts,S20,1665.44
+PO00625,Maintenance,Raw material,S06,19908.27
+PO00626,Marketing,Spare parts,S18,2341.56
+PO00627,Logistics,Spare parts,S07,819.8
+PO00628,Production,Services,S17,9914.6
+PO00629,Logistics,IT hardware,S22,9343.34
+PO00630,Marketing,Raw material,S21,4221.66
+PO00631,Maintenance,Services,S17,11916.9
+PO00632,IT,Spare parts,S12,3870.19
+PO00633,Logistics,Raw material,S24,24288.82
+PO00634,Logistics,Office,S12,124.64
+PO00635,Production,Raw material,S20,10781.03
+PO00636,IT,Raw material,S22,14660.95
+PO00637,Production,Raw material,S22,3407.95
+PO00638,Maintenance,Raw material,S04,16105.61
+PO00639,Logistics,IT hardware,S18,9633.06
+PO00640,Maintenance,Raw material,S17,9190.43
+PO00641,IT,Office,S01,591.04
+PO00642,Logistics,Services,S01,4323.24
+PO00643,Maintenance,Raw material,S25,20545.1
+PO00644,Production,IT hardware,S01,10942.61
+PO00645,Logistics,Spare parts,S05,1872.92
+PO00646,Maintenance,Raw material,S18,13005.58
+PO00647,Logistics,IT hardware,S02,7878.51
+PO00648,Production,Office,S13,550.54
+PO00649,Logistics,Raw material,S11,3337.8
+PO00650,Marketing,Office,S22,412.79
+PO00651,Marketing,Office,S12,332.94
+PO00652,Production,Office,S23,525.36
+PO00653,Production,Services,S19,22202.79
+PO00654,Maintenance,Raw material,S21,8980.42
+PO00655,Production,IT hardware,S10,7191.63
+PO00656,Production,Office,S25,446.76
+PO00657,Logistics,Raw material,S08,17721.07
+PO00658,Logistics,Spare parts,S17,872.12
+PO00659,IT,IT hardware,S14,12791.73
+PO00660,Logistics,Services,S08,17566.41
+PO00661,Production,Services,S03,26585.32
+PO00662,Marketing,Spare parts,S01,3897.63
+PO00663,Maintenance,Spare parts,S02,216.34
+PO00664,Marketing,Services,S09,25495.82
+PO00665,Production,Spare parts,S11,1614.96
+PO00666,Marketing,Spare parts,S05,332.85
+PO00667,IT,Office,S06,196.05
+PO00668,Marketing,Office,S02,783.01
+PO00669,Production,Raw material,S22,19857.19
+PO00670,Marketing,Spare parts,S25,1747.96
+PO00671,Logistics,Office,S16,284.43
+PO00672,Production,Spare parts,S13,2820.47
+PO00673,Production,Raw material,S03,8063.29
+PO00674,Production,Spare parts,S15,3229.18
+PO00675,Production,IT hardware,S07,14987.28
+PO00676,Logistics,Raw material,S03,20424.61
+PO00677,Production,IT hardware,S02,13260.29
+PO00678,Production,Raw material,S25,24646.79
+PO00679,Logistics,Office,S07,630.59
+PO00680,Marketing,Raw material,S09,9523.63
+PO00681,Logistics,Spare parts,S02,1007.09
+PO00682,Logistics,IT hardware,S17,9175.36
+PO00683,Logistics,Office,S15,116.28
+PO00684,Maintenance,Raw material,S18,19919.75
+PO00685,Logistics,Raw material,S19,14216.4
+PO00686,Production,Services,S20,15644.78
+PO00687,Logistics,Raw material,S23,11724.48
+PO00688,Marketing,IT hardware,S21,8870.85
+PO00689,Marketing,IT hardware,S05,4604.97
+PO00690,IT,Services,S03,25598.11
+PO00691,Maintenance,Raw material,S02,15744.19
+PO00692,IT,Spare parts,S07,2853.78
+PO00693,Maintenance,IT hardware,S08,9956.2
+PO00694,Marketing,IT hardware,S20,7314.17
+PO00695,IT,Spare parts,S13,250.07
+PO00696,Logistics,Spare parts,S25,2972.65
+PO00697,IT,Office,S05,160.13
+PO00698,Maintenance,Spare parts,S06,3295.81
+PO00699,Logistics,IT hardware,S12,13333.92
+PO00700,Logistics,Services,S13,25548.36
+PO00701,Production,Services,S18,19157.19
+PO00702,Maintenance,Services,S16,7370.79
+PO00703,Maintenance,Spare parts,S04,1237.19
+PO00704,Marketing,Services,S15,12955.78
+PO00705,Logistics,Services,S24,10259.67
+PO00706,Logistics,Raw material,S07,22545.84
+PO00707,Logistics,IT hardware,S10,1922.97
+PO00708,Marketing,Raw material,S15,13523.61
+PO00709,Logistics,Raw material,S21,15888.79
+PO00710,Logistics,Spare parts,S01,618.23
+PO00711,Production,Raw material,S04,23537.53
+PO00712,Marketing,Services,S14,13059.16
+PO00713,IT,Services,S01,20800.24
+PO00714,Production,Raw material,S25,11219.53
+PO00715,IT,Spare parts,S17,3822.55
+PO00716,Maintenance,Raw material,S03,23308.71
+PO00717,Logistics,Raw material,S11,5235.1
+PO00718,Production,Services,S10,7348.06
+PO00719,Maintenance,Raw material,S19,6827.32
+PO00720,IT,Spare parts,S03,3242.59
+PO00721,Production,IT hardware,S08,10910.62
+PO00722,IT,IT hardware,S19,3832.4
+PO00723,Marketing,Raw material,S22,15543.71
+PO00724,Maintenance,Raw material,S16,24137.58
+PO00725,Marketing,Raw material,S01,20423.58
+PO00726,Logistics,Raw material,S11,14806.02
+PO00727,Marketing,Spare parts,S16,1910.72
+PO00728,IT,Raw material,S07,13521.9
+PO00729,Maintenance,IT hardware,S07,14680.13
+PO00730,Production,Raw material,S18,5695.88
+PO00731,Production,IT hardware,S03,4878.81
+PO00732,Logistics,Raw material,S16,13361.31
+PO00733,Logistics,Raw material,S12,21662.39
+PO00734,IT,Spare parts,S02,2809.9
+PO00735,Marketing,IT hardware,S23,5214.87
+PO00736,Production,Raw material,S09,20390.87
+PO00737,IT,Raw material,S11,20523.5
+PO00738,Marketing,Office,S24,793.27
+PO00739,Production,Services,S05,25026.67
+PO00740,Maintenance,Raw material,S24,16784.28
+PO00741,Production,Spare parts,S03,208.13
+PO00742,IT,Spare parts,S07,3575.19
+PO00743,Production,IT hardware,S22,7294.77
+PO00744,Logistics,Spare parts,S14,3045.31
+PO00745,Production,Raw material,S08,19010.35
+PO00746,Logistics,Raw material,S06,8228.88
+PO00747,IT,Raw material,S10,15694.11
+PO00748,Maintenance,Services,S09,16529.37
+PO00749,Production,Spare parts,S01,1368.39
+PO00750,Logistics,Raw material,S12,23898.35
+PO00751,Maintenance,Spare parts,S19,957.41
+PO00752,Production,Office,S07,185.74
+PO00753,IT,Raw material,S24,23471.4
+PO00754,IT,Raw material,S16,14823.15
+PO00755,IT,Office,S10,231.71
+PO00756,Logistics,Services,S09,14349.55
+PO00757,Logistics,Office,S04,562.74
+PO00758,Maintenance,Raw material,S06,24122.86
+PO00759,Maintenance,Spare parts,S17,3256.0
+PO00760,Maintenance,Spare parts,S10,235.15
+PO00761,IT,Spare parts,S06,3706.58
+PO00762,Production,Office,S12,114.33
+PO00763,Logistics,IT hardware,S02,7612.11
+PO00764,IT,IT hardware,S21,7480.6
+PO00765,Production,Raw material,S17,21037.44
+PO00766,Marketing,Raw material,S08,3364.91
+PO00767,Logistics,Services,S06,17419.97
+PO00768,Logistics,Spare parts,S08,3216.91
+PO00769,Maintenance,Raw material,S07,13088.86
+PO00770,Logistics,Spare parts,S13,1365.52
+PO00771,Production,Raw material,S15,16671.54
+PO00772,Marketing,Spare parts,S18,3562.33
+PO00773,Maintenance,Raw material,S15,21672.58
+PO00774,IT,Office,S10,656.52
+PO00775,Marketing,Services,S13,12816.87
+PO00776,Logistics,Office,S10,662.42
+PO00777,Marketing,Raw material,S20,6494.12
+PO00778,Logistics,Raw material,S07,14195.62
+PO00779,Marketing,Services,S10,19736.3
+PO00780,Marketing,Office,S18,145.27
+PO00781,IT,Spare parts,S09,2331.66
+PO00782,Production,Services,S23,4855.62
+PO00783,Logistics,Spare parts,S18,3991.69
+PO00784,IT,Spare parts,S22,1512.27
+PO00785,Marketing,Services,S21,1693.28
+PO00786,Logistics,IT hardware,S24,1365.59
+PO00787,Marketing,Services,S25,24015.2
+PO00788,IT,Raw material,S01,5199.92
+PO00789,Marketing,IT hardware,S03,12840.17
+PO00790,Marketing,Office,S08,562.84
+PO00791,Maintenance,IT hardware,S03,7564.71
+PO00792,Maintenance,Office,S05,431.01
+PO00793,Logistics,Services,S15,2352.21
+PO00794,Maintenance,Raw material,S11,21046.34
+PO00795,Maintenance,Spare parts,S09,3758.28
+PO00796,Maintenance,IT hardware,S20,12973.58
+PO00797,Logistics,Raw material,S03,23727.9
+PO00798,Maintenance,Office,S08,431.62
+PO00799,Marketing,Raw material,S09,10579.91
+PO00800,IT,Office,S07,477.14
+PO00801,Production,Spare parts,S21,1410.5
+PO00802,Maintenance,Raw material,S16,7314.13
+PO00803,Production,Services,S01,17200.03
+PO00804,Logistics,Spare parts,S16,2210.15
+PO00805,Logistics,Office,S01,745.73
+PO00806,Logistics,Spare parts,S07,426.46
+PO00807,IT,IT hardware,S04,7098.09
+PO00808,Maintenance,Spare parts,S24,1879.17
+PO00809,Maintenance,IT hardware,S15,911.97
+PO00810,Marketing,Services,S15,28722.16
+PO00811,Maintenance,Services,S11,15364.13
+PO00812,Logistics,IT hardware,S21,1907.37
+PO00813,IT,IT hardware,S16,8619.92
+PO00814,Logistics,Raw material,S16,15063.36
+PO00815,Production,Office,S07,365.82
+PO00816,Logistics,Spare parts,S10,711.08
+PO00817,Marketing,IT hardware,S21,8180.09
+PO00818,Maintenance,Spare parts,S15,619.48
+PO00819,Maintenance,Raw material,S09,15920.84
+PO00820,Production,Office,S17,799.67
+PO00821,Logistics,Services,S12,6855.09
+PO00822,Marketing,Services,S16,17998.71
+PO00823,Logistics,Services,S01,14835.8
+PO00824,Production,Spare parts,S01,2867.57
+PO00825,Marketing,Spare parts,S03,882.38
+PO00826,IT,Raw material,S12,2720.93
+PO00827,IT,Spare parts,S12,456.13
+PO00828,Logistics,Office,S02,324.64
+PO00829,Marketing,Raw material,S20,12261.61
+PO00830,Production,Spare parts,S02,2936.97
+PO00831,Logistics,Raw material,S20,14413.42
+PO00832,Logistics,Raw material,S07,10743.43
+PO00833,IT,Services,S19,22232.18
+PO00834,Production,Spare parts,S25,516.55
+PO00835,Logistics,Office,S03,614.71
+PO00836,Marketing,Services,S20,19038.29
+PO00837,Production,Raw material,S02,17480.56
+PO00838,Marketing,Spare parts,S20,426.37
+PO00839,Logistics,Office,S25,221.99
+PO00840,Logistics,Spare parts,S22,3730.17
+PO00841,Logistics,Raw material,S17,18445.64
+PO00842,Logistics,IT hardware,S10,5489.04
+PO00843,Logistics,Office,S09,559.91
+PO00844,Maintenance,Spare parts,S06,2335.89
+PO00845,Maintenance,Services,S22,25627.46
+PO00846,Marketing,Raw material,S15,2351.27
+PO00847,IT,Services,S04,19458.39
+PO00848,Logistics,Spare parts,S25,3374.36
+PO00849,Production,Spare parts,S24,3221.02
+PO00850,Marketing,Services,S24,17226.65
+PO00851,Maintenance,Spare parts,S07,821.95
+PO00852,Logistics,Spare parts,S01,3331.09
+PO00853,Logistics,IT hardware,S11,4445.63
+PO00854,IT,Raw material,S01,19971.56
+PO00855,Logistics,IT hardware,S08,7018.64
+PO00856,Maintenance,Spare parts,S06,2749.41
+PO00857,Production,Services,S03,25127.43
+PO00858,Marketing,Services,S25,19115.81
+PO00859,Maintenance,Office,S13,439.55
+PO00860,IT,Raw material,S05,11859.9
+PO00861,Marketing,Office,S12,363.03
+PO00862,IT,Raw material,S14,8652.74
+PO00863,Marketing,Services,S11,10172.9
+PO00864,Production,Raw material,S23,24217.76
+PO00865,IT,IT hardware,S05,5370.73
+PO00866,Production,Spare parts,S15,2782.58
+PO00867,Logistics,Spare parts,S06,1834.35
+PO00868,IT,IT hardware,S11,10447.31
+PO00869,IT,Services,S21,24085.95
+PO00870,IT,Spare parts,S19,2728.85
+PO00871,Marketing,Spare parts,S06,3633.94
+PO00872,IT,Office,S03,251.76
+PO00873,IT,Services,S25,21425.76
+PO00874,Production,Spare parts,S22,1480.55
+PO00875,Logistics,Raw material,S18,22325.16
+PO00876,Maintenance,IT hardware,S07,14909.59
+PO00877,Logistics,Services,S04,3800.96
+PO00878,Logistics,Raw material,S09,13904.22
+PO00879,IT,Office,S14,230.02
+PO00880,Production,Raw material,S01,3626.01
+PO00881,Maintenance,Office,S19,361.1
+PO00882,Maintenance,Services,S04,23057.15
+PO00883,Production,IT hardware,S10,2224.19
+PO00884,Marketing,IT hardware,S13,5467.18
+PO00885,Marketing,Raw material,S04,21944.01
+PO00886,Marketing,Office,S03,260.96
+PO00887,Logistics,Spare parts,S05,554.64
+PO00888,IT,Raw material,S15,21344.94
+PO00889,Logistics,Spare parts,S23,3096.7
+PO00890,Maintenance,IT hardware,S08,8390.23
+PO00891,Marketing,IT hardware,S11,8202.22
+PO00892,Maintenance,Spare parts,S22,3394.23
+PO00893,Production,Raw material,S21,10357.1
+PO00894,IT,Services,S18,8716.39
+PO00895,IT,Office,S22,445.26
+PO00896,IT,Office,S14,424.69
+PO00897,Marketing,IT hardware,S25,13348.27
+PO00898,Production,Raw material,S07,11873.81
+PO00899,IT,Raw material,S16,2526.64
+PO00900,Production,Raw material,S04,8050.65
+PO00901,Maintenance,IT hardware,S04,6816.38
+PO00902,Maintenance,Services,S20,12840.59
+PO00903,Marketing,Raw material,S02,7285.22
+PO00904,Logistics,Spare parts,S25,1677.9
+PO00905,IT,Spare parts,S11,2871.76
+PO00906,Marketing,Spare parts,S20,1330.53
+PO00907,Logistics,Services,S05,19632.14
+PO00908,Maintenance,Office,S03,581.28
+PO00909,Maintenance,Services,S15,3364.75
+PO00910,Logistics,Office,S17,104.57
+PO00911,Maintenance,Raw material,S21,13135.83
+PO00912,Marketing,IT hardware,S15,7965.93
+PO00913,Maintenance,Office,S19,133.63
+PO00914,IT,Spare parts,S24,1291.91
+PO00915,Marketing,Spare parts,S23,1246.57
+PO00916,Marketing,Spare parts,S08,2823.2
+PO00917,IT,Spare parts,S06,1933.38
+PO00918,Production,Spare parts,S21,1810.78
+PO00919,Maintenance,IT hardware,S21,10845.48
+PO00920,Maintenance,Spare parts,S19,292.08
+PO00921,Marketing,IT hardware,S01,5892.35
+PO00922,Marketing,Office,S19,329.16
+PO00923,Maintenance,Raw material,S13,3844.58
+PO00924,Marketing,Raw material,S04,17571.75
+PO00925,Maintenance,Office,S13,407.13
+PO00926,Marketing,Services,S23,22753.77
+PO00927,Logistics,Raw material,S22,18861.76
+PO00928,Marketing,Raw material,S08,9355.75
+PO00929,Marketing,Raw material,S02,23586.42
+PO00930,Logistics,Office,S03,564.94
+PO00931,IT,IT hardware,S01,3075.95
+PO00932,Marketing,Raw material,S17,13917.77
+PO00933,IT,IT hardware,S16,6520.32
+PO00934,Production,Spare parts,S11,3051.58
+PO00935,Production,IT hardware,S18,12398.46
+PO00936,Marketing,IT hardware,S18,1109.69
+PO00937,Logistics,Raw material,S08,21481.34
+PO00938,Logistics,Spare parts,S11,441.17
+PO00939,Marketing,Raw material,S22,3251.5
+PO00940,Logistics,Services,S03,4605.53
+PO00941,Maintenance,Services,S20,5043.51
+PO00942,IT,Spare parts,S13,2949.13
+PO00943,Marketing,Services,S24,24937.79
+PO00944,IT,Services,S03,5770.65
+PO00945,Production,Office,S03,640.65
+PO00946,Marketing,Raw material,S18,16568.82
+PO00947,Marketing,Raw material,S23,7622.21
+PO00948,Maintenance,Spare parts,S21,3654.28
+PO00949,Production,Office,S02,234.63
+PO00950,Production,Raw material,S17,12579.56
+PO00951,Logistics,Office,S06,57.56
+PO00952,Maintenance,Raw material,S04,18061.33
+PO00953,Logistics,Services,S12,11947.53
+PO00954,Marketing,IT hardware,S15,10857.01
+PO00955,IT,Raw material,S21,10694.2
+PO00956,Production,Raw material,S10,13245.59
+PO00957,Production,Spare parts,S15,3977.46
+PO00958,IT,IT hardware,S12,2921.03
+PO00959,IT,Spare parts,S12,494.05
+PO00960,Production,Spare parts,S02,1587.36
+PO00961,Marketing,Office,S04,268.11
+PO00962,Maintenance,Spare parts,S10,2232.81
+PO00963,Production,Raw material,S10,6650.53
+PO00964,IT,Office,S14,58.13
+PO00965,Marketing,Raw material,S22,8885.93
+PO00966,Production,Office,S12,368.55
+PO00967,Marketing,Raw material,S21,21094.33
+PO00968,Maintenance,Office,S11,464.66
+PO00969,Production,Spare parts,S17,3183.81
+PO00970,Maintenance,Raw material,S08,13579.1
+PO00971,Logistics,Office,S15,430.28
+PO00972,Production,Office,S12,765.71
+PO00973,Production,Raw material,S24,3471.92
+PO00974,Logistics,Office,S06,584.8
+PO00975,Logistics,Spare parts,S16,2551.97
+PO00976,Maintenance,Services,S15,2120.75
+PO00977,Logistics,IT hardware,S25,2940.95
+PO00978,Maintenance,Raw material,S03,22735.47
+PO00979,IT,Spare parts,S25,3214.74
+PO00980,Logistics,Services,S12,24952.29
+PO00981,Maintenance,Spare parts,S11,1304.93
+PO00982,Maintenance,IT hardware,S05,11386.65
+PO00983,Maintenance,Services,S14,3720.2
+PO00984,Logistics,Spare parts,S19,1760.91
+PO00985,IT,Raw material,S05,11592.22
+PO00986,IT,Services,S16,15908.27
+PO00987,Marketing,Services,S03,3603.4
+PO00988,Maintenance,Raw material,S01,5397.3
+PO00989,Production,Services,S05,3945.16
+PO00990,Marketing,Raw material,S25,20151.29
+PO00991,Marketing,Spare parts,S01,1214.17
+PO00992,Maintenance,Services,S19,7425.6
+PO00993,IT,Spare parts,S03,3400.59
+PO00994,Maintenance,Raw material,S17,16550.65
+PO00995,Marketing,Office,S12,635.06
+PO00996,IT,Raw material,S06,21548.02
+PO00997,Maintenance,Services,S17,19520.94
+PO00998,Logistics,Raw material,S20,10606.88
+PO00999,Logistics,Office,S18,634.34
+PO01000,Production,Raw material,S22,18826.78
+PO01001,Logistics,Raw material,S16,4275.29
+PO01002,Maintenance,IT hardware,S14,2581.03
+PO01003,IT,Raw material,S16,7487.86
+PO01004,Logistics,IT hardware,S20,8321.08
+PO01005,IT,Spare parts,S09,1939.8
+PO01006,Maintenance,IT hardware,S25,3657.19
+PO01007,Logistics,IT hardware,S12,1742.49
+PO01008,IT,IT hardware,S23,13333.12
+PO01009,Marketing,Spare parts,S06,3150.8
+PO01010,Maintenance,Services,S14,26690.01
+PO01011,Marketing,IT hardware,S05,3041.68
+PO01012,Logistics,Office,S02,625.33
+PO01013,Maintenance,Raw material,S03,7546.23
+PO01014,Production,Office,S01,231.46
+PO01015,IT,Spare parts,S14,3709.69
+PO01016,Marketing,Services,S09,12737.0
+PO01017,Logistics,Spare parts,S20,2073.4
+PO01018,Logistics,Raw material,S04,19881.22
+PO01019,Production,Spare parts,S14,2059.21
+PO01020,Production,Raw material,S24,11581.13
+PO01021,Maintenance,Services,S19,21997.67
+PO01022,IT,Raw material,S19,6286.77
+PO01023,Marketing,Raw material,S24,8213.72
+PO01024,Logistics,Raw material,S16,14773.85
+PO01025,IT,Services,S24,8026.15
+PO01026,Maintenance,Raw material,S22,3906.8
+PO01027,IT,Spare parts,S02,1490.99
+PO01028,Logistics,Raw material,S20,7443.14
+PO01029,Logistics,Spare parts,S13,1786.02
+PO01030,Marketing,Services,S09,23445.82
+PO01031,Maintenance,Services,S21,4575.78
+PO01032,Logistics,Spare parts,S23,426.29
+PO01033,Production,Services,S14,27461.81
+PO01034,Marketing,Spare parts,S07,1088.32
+PO01035,Maintenance,Raw material,S24,15464.2
+PO01036,Logistics,Spare parts,S01,2844.14
+PO01037,Production,Office,S07,618.12
+PO01038,IT,Spare parts,S18,3753.53
+PO01039,Marketing,Raw material,S14,13488.09
+PO01040,Marketing,Raw material,S07,10422.8
+PO01041,Logistics,Services,S08,20847.08
+PO01042,Maintenance,Office,S24,590.2
+PO01043,Maintenance,IT hardware,S11,4578.38
+PO01044,Maintenance,Services,S02,28631.47
+PO01045,Marketing,IT hardware,S08,4446.24
+PO01046,Marketing,Office,S08,503.14
+PO01047,Production,IT hardware,S06,3772.51
+PO01048,IT,IT hardware,S11,7377.34
+PO01049,Logistics,Spare parts,S16,2769.37
+PO01050,Maintenance,Raw material,S12,16465.02
+PO01051,Logistics,Raw material,S12,20036.55
+PO01052,IT,Spare parts,S04,1830.8
+PO01053,Production,Services,S11,2726.53
+PO01054,Maintenance,IT hardware,S19,9880.82
+PO01055,IT,IT hardware,S09,8866.62
+PO01056,Marketing,Spare parts,S13,3836.2
+PO01057,Logistics,Spare parts,S11,3271.83
+PO01058,IT,IT hardware,S13,6643.37
+PO01059,Marketing,Raw material,S19,16540.39
+PO01060,IT,Spare parts,S24,1101.4
+PO01061,IT,Spare parts,S21,1001.08
+PO01062,Production,Office,S17,392.94
+PO01063,Maintenance,IT hardware,S24,8016.47
+PO01064,Maintenance,Raw material,S23,13110.58
+PO01065,Logistics,Services,S01,22301.37
+PO01066,Logistics,Spare parts,S24,1872.89
+PO01067,Logistics,Office,S05,463.63
+PO01068,Production,Raw material,S04,13401.01
+PO01069,Production,Raw material,S09,20100.81
+PO01070,IT,Raw material,S15,6679.29
+PO01071,Logistics,Raw material,S12,11327.88
+PO01072,Production,Office,S02,93.62
+PO01073,Maintenance,Spare parts,S23,2811.71
+PO01074,Logistics,Spare parts,S06,1312.33
+PO01075,Maintenance,Services,S05,27290.77
+PO01076,Logistics,Raw material,S20,16485.2
+PO01077,Logistics,Spare parts,S13,425.68
+PO01078,Production,Spare parts,S01,1559.18
+PO01079,Marketing,Services,S18,22803.67
+PO01080,IT,Raw material,S07,8302.49
+PO01081,Marketing,Spare parts,S18,3460.23
+PO01082,Logistics,Services,S11,17938.34
+PO01083,Logistics,Raw material,S23,7983.57
+PO01084,Logistics,Spare parts,S11,3396.77
+PO01085,Production,Office,S21,608.45
+PO01086,Production,Spare parts,S05,3845.92
+PO01087,IT,Spare parts,S25,2115.74
+PO01088,Production,Services,S12,2667.63
+PO01089,Logistics,Raw material,S15,16549.18
+PO01090,Logistics,Spare parts,S18,1401.72
+PO01091,Maintenance,IT hardware,S16,6029.54
+PO01092,Maintenance,Spare parts,S09,1018.29
+PO01093,Logistics,Raw material,S22,10134.73
+PO01094,Logistics,Spare parts,S08,3934.12
+PO01095,Production,Raw material,S12,22288.77
+PO01096,Maintenance,IT hardware,S20,584.27
+PO01097,IT,Spare parts,S12,3923.38
+PO01098,Logistics,Office,S06,569.02
+PO01099,IT,Spare parts,S22,574.1
+PO01100,IT,Spare parts,S04,1962.41
+PO01101,Logistics,Raw material,S24,17416.36
+PO01102,IT,Spare parts,S05,837.38
+PO01103,Marketing,Raw material,S01,8061.75
+PO01104,Marketing,Spare parts,S03,1039.92
+PO01105,IT,Office,S11,491.9
+PO01106,Logistics,Raw material,S18,21527.02
+PO01107,Production,Spare parts,S04,984.45
+PO01108,IT,IT hardware,S03,14686.33
+PO01109,Logistics,Raw material,S09,6260.28
+PO01110,Production,Raw material,S01,20771.82
+PO01111,Marketing,Spare parts,S20,503.47
+PO01112,Production,Raw material,S07,5886.81
+PO01113,Logistics,Spare parts,S01,1277.73
+PO01114,Logistics,Raw material,S15,8330.86
+PO01115,IT,Services,S01,5441.11
+PO01116,Logistics,Spare parts,S07,3512.06
+PO01117,Marketing,Services,S22,27174.27
+PO01118,IT,Raw material,S21,16030.85
+PO01119,Marketing,IT hardware,S03,12873.51
+PO01120,Marketing,Spare parts,S13,3175.37
+PO01121,Marketing,Office,S13,234.06
+PO01122,Maintenance,Raw material,S25,24510.41
+PO01123,Production,Services,S02,22688.32
+PO01124,Marketing,Services,S15,6507.26
+PO01125,Logistics,Raw material,S24,10196.91
+PO01126,Marketing,Office,S01,671.84
+PO01127,Logistics,Spare parts,S09,2276.71
+PO01128,Logistics,Raw material,S22,23920.9
+PO01129,Logistics,IT hardware,S24,13969.95
+PO01130,Logistics,Raw material,S13,7452.65
+PO01131,Marketing,Spare parts,S16,2670.34
+PO01132,Production,Services,S12,15585.65
+PO01133,IT,Raw material,S05,11741.68
+PO01134,Production,Spare parts,S25,2400.59
+PO01135,Marketing,Raw material,S14,7862.74
+PO01136,Marketing,Spare parts,S25,3710.38
+PO01137,Marketing,IT hardware,S10,12681.6
+PO01138,IT,Services,S11,4678.14
+PO01139,IT,Raw material,S17,2176.81
+PO01140,Marketing,Office,S04,267.53
+PO01141,Maintenance,Office,S03,418.57
+PO01142,Logistics,Services,S16,19665.05
+PO01143,Maintenance,Spare parts,S02,1562.36
+PO01144,Logistics,Office,S16,333.58
+PO01145,Marketing,Services,S11,27737.48
+PO01146,IT,IT hardware,S08,2573.5
+PO01147,Logistics,IT hardware,S15,1175.94
+PO01148,Production,Raw material,S13,9372.61
+PO01149,Logistics,Spare parts,S05,812.97
+PO01150,Marketing,Spare parts,S15,2525.35
+PO01151,IT,Office,S19,192.22
+PO01152,IT,Services,S19,21239.12
+PO01153,Logistics,Raw material,S22,16881.38
+PO01154,Marketing,Spare parts,S18,1243.73
+PO01155,Maintenance,Spare parts,S23,1308.58
+PO01156,Production,Raw material,S25,23796.1
+PO01157,Maintenance,Spare parts,S13,3080.99
+PO01158,IT,Services,S13,1303.11
+PO01159,Maintenance,Raw material,S17,4165.46
+PO01160,Maintenance,Services,S10,21947.16
+PO01161,IT,Raw material,S08,12590.37
+PO01162,Logistics,IT hardware,S13,11351.59
+PO01163,Production,Raw material,S11,2159.47
+PO01164,Marketing,Services,S07,16292.53
+PO01165,IT,Raw material,S09,22739.39
+PO01166,Maintenance,Services,S02,4960.91
+PO01167,Maintenance,IT hardware,S06,9750.07
+PO01168,Marketing,Raw material,S15,5437.47
+PO01169,Marketing,Office,S12,131.17
+PO01170,Marketing,Spare parts,S24,938.98
+PO01171,Maintenance,Spare parts,S16,219.74
+PO01172,Logistics,Spare parts,S09,3111.03
+PO01173,Logistics,Spare parts,S06,2984.73
+PO01174,Logistics,Spare parts,S22,3884.66
+PO01175,Marketing,Raw material,S13,11490.98
+PO01176,Logistics,Office,S04,179.08
+PO01177,IT,Services,S13,27586.2
+PO01178,Logistics,Raw material,S17,19991.55
+PO01179,Logistics,Raw material,S05,2965.94
+PO01180,Production,Spare parts,S19,790.59
+PO01181,IT,Raw material,S16,13382.81
+PO01182,Marketing,Services,S20,27159.43
+PO01183,IT,Office,S08,732.82
+PO01184,Logistics,Spare parts,S22,1997.95
+PO01185,Production,Spare parts,S25,1494.73
+PO01186,Logistics,Spare parts,S10,2318.95
+PO01187,Production,IT hardware,S17,6556.46
+PO01188,Maintenance,Spare parts,S16,492.77
+PO01189,Marketing,Raw material,S21,17625.52
+PO01190,Logistics,Raw material,S04,9173.86
+PO01191,Production,Raw material,S03,2879.04
+PO01192,Logistics,Raw material,S22,9209.82
+PO01193,IT,Spare parts,S21,3487.04
+PO01194,Maintenance,Raw material,S09,9030.9
+PO01195,Maintenance,IT hardware,S04,2834.37
+PO01196,Maintenance,Services,S11,11149.33
+PO01197,Production,IT hardware,S11,948.43
+PO01198,Marketing,Raw material,S05,14419.26
+PO01199,Maintenance,Services,S12,29717.06
+PO01200,IT,Office,S09,396.59
+PO01201,Logistics,Spare parts,S17,2990.35
+PO01202,Marketing,Raw material,S10,3896.01
+PO01203,Maintenance,Raw material,S11,16146.78
+PO01204,Logistics,Raw material,S23,22062.58
+PO01205,IT,Services,S25,11335.49
+PO01206,Maintenance,Raw material,S18,14884.57
+PO01207,Logistics,IT hardware,S06,11339.0
+PO01208,IT,Spare parts,S23,1614.19
+PO01209,Maintenance,Raw material,S21,21343.62
+PO01210,Logistics,Spare parts,S04,2409.47
+PO01211,Marketing,Spare parts,S22,1918.84
+PO01212,Marketing,Office,S08,629.19
+PO01213,Production,IT hardware,S22,14183.49
+PO01214,Production,Spare parts,S06,929.9
+PO01215,Logistics,Spare parts,S12,1984.92
+PO01216,Marketing,Spare parts,S09,1434.48
+PO01217,Logistics,Spare parts,S10,1937.6
+PO01218,IT,Raw material,S06,16879.51
+PO01219,Logistics,Raw material,S17,12244.45
+PO01220,IT,Spare parts,S05,2959.7
+PO01221,IT,Raw material,S14,12601.44
+PO01222,Logistics,Office,S24,558.39
+PO01223,Logistics,IT hardware,S07,4085.01
+PO01224,Production,Raw material,S24,16574.38
+PO01225,Production,Spare parts,S18,933.67
+PO01226,Maintenance,Office,S18,552.51
+PO01227,IT,IT hardware,S11,7390.05
+PO01228,Maintenance,Office,S04,71.58
+PO01229,IT,Raw material,S01,13388.63
+PO01230,Logistics,Spare parts,S12,532.11
+PO01231,Marketing,IT hardware,S14,13368.71
+PO01232,Maintenance,Raw material,S08,14451.61
+PO01233,Marketing,Services,S06,28233.7
+PO01234,Marketing,Office,S11,752.76
+PO01235,Production,IT hardware,S25,12239.97
+PO01236,IT,Office,S11,619.8
+PO01237,IT,Raw material,S05,7656.16
+PO01238,Marketing,Spare parts,S23,323.52
+PO01239,Logistics,Services,S20,23403.4
+PO01240,IT,Spare parts,S10,1311.35
+PO01241,Maintenance,Raw material,S17,8699.6
+PO01242,Logistics,IT hardware,S06,2531.71
+PO01243,Marketing,Services,S07,7072.37
+PO01244,Production,Raw material,S22,22427.64
+PO01245,Marketing,Office,S16,187.79
+PO01246,Production,Office,S20,544.02
+PO01247,Maintenance,Raw material,S03,16532.37
+PO01248,Maintenance,Spare parts,S15,3192.0
+PO01249,Maintenance,Services,S17,9019.76
+PO01250,Logistics,Raw material,S21,20815.6
+PO01251,Maintenance,Raw material,S08,7870.11
+PO01252,IT,IT hardware,S08,12052.72
+PO01253,Maintenance,Raw material,S05,22280.11
+PO01254,Logistics,Spare parts,S07,1692.82
+PO01255,Marketing,IT hardware,S04,8617.23
+PO01256,Marketing,Raw material,S20,19611.34
+PO01257,Maintenance,Raw material,S04,6016.62
+PO01258,Maintenance,Raw material,S11,15391.69
+PO01259,Production,Raw material,S11,7451.53
+PO01260,Marketing,IT hardware,S06,5547.78
+PO01261,IT,IT hardware,S01,874.14
+PO01262,Production,Services,S23,3520.46
+PO01263,Logistics,Office,S22,646.54
+PO01264,Maintenance,Raw material,S10,18322.73
+PO01265,IT,Raw material,S17,20345.77
+PO01266,Maintenance,Services,S09,10228.1
+PO01267,IT,Raw material,S22,20903.06
+PO01268,Marketing,Spare parts,S05,1227.75
+PO01269,Production,Services,S02,13558.62
+PO01270,Logistics,IT hardware,S18,4234.69
+PO01271,Maintenance,Raw material,S01,21714.81
+PO01272,Production,Raw material,S11,5619.18
+PO01273,Production,Raw material,S05,4251.36
+PO01274,Marketing,IT hardware,S08,3800.97
+PO01275,Maintenance,IT hardware,S06,6337.51
+PO01276,Marketing,Spare parts,S08,948.63
+PO01277,IT,Spare parts,S15,2694.65
+PO01278,Logistics,Office,S21,428.62
+PO01279,Logistics,Office,S24,659.68
+PO01280,IT,IT hardware,S12,12783.01
+PO01281,IT,Services,S02,9841.86
+PO01282,Logistics,Spare parts,S23,3774.12
+PO01283,Logistics,Spare parts,S25,2211.46
+PO01284,Maintenance,Office,S22,343.9
+PO01285,Marketing,Raw material,S05,8757.87
+PO01286,Maintenance,Spare parts,S04,3241.51
+PO01287,Marketing,Spare parts,S01,1902.37
+PO01288,IT,Raw material,S16,16218.84
+PO01289,Logistics,IT hardware,S11,8631.84
+PO01290,Production,Raw material,S18,24699.23
+PO01291,Logistics,Raw material,S01,4701.82
+PO01292,Marketing,Spare parts,S25,2446.1
+PO01293,IT,Spare parts,S17,3552.42
+PO01294,Maintenance,Raw material,S22,10986.94
+PO01295,Maintenance,Raw material,S04,22694.39
+PO01296,IT,Office,S18,245.39
+PO01297,Maintenance,IT hardware,S24,6827.0
+PO01298,Production,Services,S09,4012.56
+PO01299,Logistics,Raw material,S02,21478.18
+PO01300,Maintenance,Raw material,S12,16406.63
+PO01301,Production,Office,S02,763.2
+PO01302,Logistics,Spare parts,S10,3999.84
+PO01303,Logistics,Raw material,S23,10822.06
+PO01304,IT,Raw material,S10,5773.75
+PO01305,Logistics,Spare parts,S18,1744.79
+PO01306,Logistics,IT hardware,S03,2856.3
+PO01307,Marketing,IT hardware,S11,4184.32
+PO01308,Production,Spare parts,S03,906.97
+PO01309,Marketing,IT hardware,S23,12364.0
+PO01310,Logistics,Spare parts,S16,789.71
+PO01311,IT,Spare parts,S15,769.1
+PO01312,Maintenance,IT hardware,S03,10651.75
+PO01313,IT,Spare parts,S08,2653.31
+PO01314,Maintenance,Spare parts,S12,1612.46
+PO01315,IT,Raw material,S07,14359.85
+PO01316,Logistics,Services,S16,8998.58
+PO01317,Maintenance,Spare parts,S05,3458.45
+PO01318,Maintenance,Raw material,S25,8615.1
+PO01319,IT,Spare parts,S17,643.92
+PO01320,Production,IT hardware,S17,4201.68
+PO01321,IT,IT hardware,S24,2700.22
+PO01322,Production,Raw material,S06,7868.18
+PO01323,Logistics,Raw material,S21,6527.53
+PO01324,IT,IT hardware,S24,9061.88
+PO01325,Marketing,Raw material,S20,2704.43
+PO01326,Production,Raw material,S06,7365.32
+PO01327,Logistics,Office,S18,479.09
+PO01328,Marketing,Services,S15,9487.06
+PO01329,Maintenance,Services,S21,12925.54
+PO01330,IT,Spare parts,S11,812.93
+PO01331,Production,Office,S19,175.0
+PO01332,Production,Raw material,S14,16387.43
+PO01333,IT,Spare parts,S01,1427.51
+PO01334,Maintenance,Office,S15,117.85
+PO01335,IT,Spare parts,S06,1299.71
+PO01336,Logistics,IT hardware,S17,10171.23
+PO01337,Marketing,Raw material,S12,21438.89
+PO01338,Maintenance,Spare parts,S06,2981.97
+PO01339,Production,Raw material,S13,16053.8
+PO01340,Maintenance,IT hardware,S16,3428.85
+PO01341,IT,Raw material,S20,2102.1
+PO01342,Marketing,Spare parts,S14,3459.53
+PO01343,Marketing,Spare parts,S14,3367.47
+PO01344,Marketing,IT hardware,S24,10665.37
+PO01345,Maintenance,Raw material,S12,4146.75
+PO01346,Maintenance,IT hardware,S15,9302.93
+PO01347,Marketing,Raw material,S21,13569.51
+PO01348,Marketing,Raw material,S02,22871.44
+PO01349,Marketing,Spare parts,S25,1011.21
+PO01350,Logistics,Spare parts,S09,3801.16
+PO01351,Marketing,Raw material,S11,21169.24
+PO01352,Maintenance,Spare parts,S06,358.06
+PO01353,IT,Raw material,S08,3070.46
+PO01354,Marketing,Raw material,S15,18430.85
+PO01355,Marketing,Spare parts,S17,211.56
+PO01356,Production,IT hardware,S01,13059.54
+PO01357,Production,Raw material,S23,22506.91
+PO01358,Production,Spare parts,S10,3582.66
+PO01359,Logistics,Spare parts,S17,2902.12
+PO01360,Production,Raw material,S21,23415.01
+PO01361,Maintenance,Office,S04,742.11
+PO01362,IT,Raw material,S22,22241.33
+PO01363,IT,Spare parts,S09,3575.8
+PO01364,Production,Raw material,S23,23507.3
+PO01365,Production,Raw material,S17,19087.98
+PO01366,Production,Services,S24,5372.22
+PO01367,Maintenance,Services,S11,18415.03
+PO01368,Maintenance,Spare parts,S16,2028.84
+PO01369,Logistics,Spare parts,S17,1083.25
+PO01370,Marketing,Raw material,S08,18782.61
+PO01371,Logistics,Raw material,S24,21671.79
+PO01372,Production,Spare parts,S10,3625.75
+PO01373,IT,IT hardware,S10,11265.65
+PO01374,Marketing,Spare parts,S14,1157.77
+PO01375,Logistics,Services,S23,16047.6
+PO01376,Maintenance,Office,S22,62.91
+PO01377,Maintenance,Raw material,S22,14441.51
+PO01378,Marketing,Services,S05,7962.51
+PO01379,Maintenance,Services,S23,14519.3
+PO01380,Production,Raw material,S15,13120.81
+PO01381,Marketing,Spare parts,S16,3816.66
+PO01382,Production,Office,S04,65.64
+PO01383,IT,Spare parts,S22,2024.95
+PO01384,IT,Spare parts,S12,3273.18
+PO01385,Marketing,Raw material,S04,7807.58
+PO01386,Maintenance,Spare parts,S09,2711.25
+PO01387,Production,Services,S22,15758.2
+PO01388,IT,Spare parts,S22,2684.75
+PO01389,Maintenance,Services,S08,1334.64
+PO01390,IT,Office,S14,528.12
+PO01391,Production,Spare parts,S19,2671.68
+PO01392,Logistics,Office,S02,765.11
+PO01393,Marketing,Spare parts,S24,3269.03
+PO01394,Logistics,Services,S11,7895.89
+PO01395,Marketing,Raw material,S07,10344.9
+PO01396,Maintenance,Raw material,S16,23637.7
+PO01397,Production,Raw material,S08,8178.09
+PO01398,IT,Office,S11,566.26
+PO01399,Marketing,Spare parts,S02,1347.8
+PO01400,Maintenance,Raw material,S15,18904.91
+PO01401,IT,Office,S05,237.18
+PO01402,Maintenance,Raw material,S02,9148.22
+PO01403,Maintenance,Spare parts,S09,3962.15
+PO01404,Marketing,Spare parts,S16,3415.59
+PO01405,Logistics,Spare parts,S25,495.77
+PO01406,Maintenance,IT hardware,S08,3430.22
+PO01407,IT,Raw material,S19,20153.86
+PO01408,Marketing,Raw material,S16,17972.68
+PO01409,Logistics,Office,S19,198.22
+PO01410,Production,Office,S23,685.77
+PO01411,Logistics,Services,S06,19981.66
+PO01412,Production,Office,S05,679.01
+PO01413,Marketing,IT hardware,S20,8406.02
+PO01414,Logistics,IT hardware,S14,1955.96
+PO01415,Marketing,Spare parts,S25,2019.33
+PO01416,IT,Spare parts,S14,2850.48
+PO01417,Logistics,Raw material,S22,20553.36
+PO01418,Marketing,Services,S22,15820.93
+PO01419,Production,Services,S10,17852.6
+PO01420,Production,Raw material,S07,20472.44
+PO01421,Maintenance,Office,S22,215.24
+PO01422,Maintenance,IT hardware,S21,4692.87
+PO01423,Marketing,Raw material,S06,3643.85
+PO01424,Logistics,Raw material,S24,19325.15
+PO01425,Logistics,Spare parts,S13,2077.86
+PO01426,Maintenance,Spare parts,S19,3924.77
+PO01427,IT,Raw material,S09,7057.02
+PO01428,Marketing,Services,S04,26152.93
+PO01429,Marketing,Spare parts,S12,2322.93
+PO01430,Maintenance,Spare parts,S04,2974.18
+PO01431,Logistics,IT hardware,S25,884.91
+PO01432,Marketing,Raw material,S05,22954.64
+PO01433,Maintenance,Raw material,S24,24718.5
+PO01434,IT,IT hardware,S02,4011.35
+PO01435,Marketing,IT hardware,S02,7208.78
+PO01436,Maintenance,Services,S19,11103.96
+PO01437,IT,Services,S02,11021.21
+PO01438,IT,Raw material,S04,19789.28
+PO01439,IT,IT hardware,S23,3612.18
+PO01440,Logistics,Spare parts,S19,3722.01
+PO01441,IT,Spare parts,S11,2047.79
+PO01442,Production,Raw material,S09,19285.44
+PO01443,Maintenance,Services,S25,8819.59
+PO01444,Production,Services,S11,2031.47
+PO01445,IT,Spare parts,S11,964.29
+PO01446,Logistics,Office,S21,265.93
+PO01447,Logistics,Spare parts,S24,3862.09
+PO01448,Production,Office,S09,472.14
+PO01449,Maintenance,Office,S14,219.1
+PO01450,Marketing,Office,S08,428.2
+PO01451,Maintenance,Raw material,S03,12834.92
+PO01452,IT,Raw material,S16,10603.78
+PO01453,IT,Raw material,S24,20483.41
+PO01454,Production,Services,S13,21348.0
+PO01455,Marketing,Spare parts,S09,2996.88
+PO01456,Marketing,Raw material,S05,8214.85
+PO01457,Marketing,Office,S15,191.66
+PO01458,Production,Spare parts,S06,3244.88
+PO01459,Production,Office,S16,449.55
+PO01460,IT,IT hardware,S23,10599.22
+PO01461,Marketing,Raw material,S17,24083.34
+PO01462,Marketing,Office,S12,424.32
+PO01463,IT,IT hardware,S01,12340.24
+PO01464,Marketing,Spare parts,S15,2463.59
+PO01465,IT,IT hardware,S02,1232.8
+PO01466,Maintenance,Spare parts,S04,1974.17
+PO01467,Production,IT hardware,S19,10203.59
+PO01468,Marketing,Raw material,S12,4861.34
+PO01469,IT,Raw material,S19,18233.21
+PO01470,IT,Spare parts,S03,599.95
+PO01471,Marketing,Services,S23,9291.72
+PO01472,Maintenance,Spare parts,S10,2800.7
+PO01473,Logistics,Office,S24,75.9
+PO01474,Maintenance,Office,S23,774.71
+PO01475,Maintenance,Raw material,S10,15025.5
+PO01476,Maintenance,Spare parts,S04,2907.65
+PO01477,Production,Raw material,S23,23081.35
+PO01478,Maintenance,Raw material,S18,21883.84
+PO01479,Logistics,IT hardware,S13,12438.89
+PO01480,Production,IT hardware,S09,3005.29
+PO01481,Production,Spare parts,S02,2466.21
+PO01482,Maintenance,Raw material,S02,21842.32
+PO01483,Maintenance,Spare parts,S11,3918.73
+PO01484,Production,Raw material,S13,6316.34
+PO01485,Maintenance,Office,S19,256.36
+PO01486,Production,IT hardware,S11,9576.15
+PO01487,Marketing,Spare parts,S11,2016.6
+PO01488,Production,Office,S06,365.22
+PO01489,Maintenance,Spare parts,S24,278.92
+PO01490,Production,Office,S10,502.86
+PO01491,Maintenance,Services,S06,4176.35
+PO01492,Maintenance,Office,S04,625.75
+PO01493,Maintenance,Spare parts,S14,3163.61
+PO01494,Marketing,Office,S07,392.45
+PO01495,IT,Office,S09,698.0
+PO01496,Marketing,Office,S15,577.95
+PO01497,IT,Raw material,S19,19703.61
+PO01498,IT,Raw material,S09,12787.82
+PO01499,Logistics,Services,S07,14077.59
+PO01500,Production,Spare parts,S18,3830.67
+PO01501,Production,Raw material,S07,13272.45
+PO01502,Maintenance,Office,S24,622.03
+PO01503,Logistics,Raw material,S24,5323.16
+PO01504,Production,Spare parts,S01,1942.27
+PO01505,Maintenance,Spare parts,S01,3523.0
+PO01506,Production,Spare parts,S14,1453.72
+PO01507,Logistics,IT hardware,S16,6682.84
+PO01508,Logistics,Services,S17,15324.76
+PO01509,Maintenance,Raw material,S04,2808.63
+PO01510,Marketing,IT hardware,S13,13349.42
+PO01511,IT,Services,S03,14821.01
+PO01512,Production,Services,S22,22141.53
+PO01513,Production,Raw material,S18,14799.51
+PO01514,Marketing,Office,S05,685.21
+PO01515,IT,Raw material,S12,19818.37
+PO01516,Logistics,Raw material,S06,22601.73
+PO01517,Maintenance,Office,S09,271.05
+PO01518,Logistics,Raw material,S02,5014.65
+PO01519,Marketing,Services,S17,16801.17
+PO01520,Maintenance,Services,S14,24274.16
+PO01521,Marketing,Office,S15,625.98
+PO01522,Marketing,Office,S10,701.19
+PO01523,Production,Services,S10,5606.21
+PO01524,Marketing,Office,S17,85.36
+PO01525,Marketing,Raw material,S04,15709.89
+PO01526,IT,Raw material,S13,18653.01
+PO01527,IT,IT hardware,S23,12256.86
+PO01528,Maintenance,IT hardware,S19,8840.02
+PO01529,IT,Raw material,S16,4588.16
+PO01530,Production,Services,S06,22926.21
+PO01531,Production,Office,S21,268.83
+PO01532,IT,Spare parts,S22,3693.68
+PO01533,Maintenance,IT hardware,S17,6751.21
+PO01534,Logistics,IT hardware,S02,1056.89
+PO01535,Marketing,Services,S11,13675.01
+PO01536,Marketing,Raw material,S12,14276.85
+PO01537,Maintenance,Services,S23,14622.99
+PO01538,IT,Raw material,S20,17147.53
+PO01539,Marketing,Spare parts,S01,2190.59
+PO01540,Production,IT hardware,S22,6601.96
+PO01541,Logistics,Services,S04,21785.27
+PO01542,Production,Spare parts,S04,2929.56
+PO01543,Logistics,Spare parts,S22,3483.69
+PO01544,Production,IT hardware,S13,12488.07
+PO01545,Logistics,Office,S06,556.83
+PO01546,Logistics,Raw material,S23,15951.58
+PO01547,Maintenance,Office,S01,149.59
+PO01548,Logistics,Services,S07,12950.64
+PO01549,Marketing,Raw material,S10,20986.44
+PO01550,IT,Office,S03,301.57
+PO01551,IT,Spare parts,S06,1781.94
+PO01552,Production,Spare parts,S01,899.48
+PO01553,Logistics,IT hardware,S02,6395.19
+PO01554,IT,Raw material,S23,24710.1
+PO01555,Maintenance,IT hardware,S24,5875.56
+PO01556,Logistics,Spare parts,S22,2294.11
+PO01557,Logistics,Raw material,S04,3160.57
+PO01558,Logistics,Raw material,S16,19919.29
+PO01559,Logistics,Office,S11,779.64
+PO01560,IT,Services,S13,25310.21
+PO01561,Logistics,Raw material,S21,7034.61
+PO01562,Production,Office,S04,373.62
+PO01563,Production,IT hardware,S25,3977.43
+PO01564,Marketing,IT hardware,S13,4681.91
+PO01565,Maintenance,IT hardware,S05,11973.56
+PO01566,Marketing,IT hardware,S22,8385.67
+PO01567,Production,Raw material,S20,7471.93
+PO01568,IT,Services,S03,5781.62
+PO01569,Marketing,Office,S14,129.04
+PO01570,Maintenance,Spare parts,S24,983.42
+PO01571,Marketing,Raw material,S05,2500.45
+PO01572,Production,Office,S15,441.8
+PO01573,Maintenance,Services,S07,11049.6
+PO01574,IT,Services,S10,1004.14
+PO01575,Production,Spare parts,S06,799.83
+PO01576,Logistics,Raw material,S24,13392.44
+PO01577,IT,IT hardware,S10,622.5
+PO01578,Production,Raw material,S07,14749.35
+PO01579,Production,Services,S04,28146.26
+PO01580,Marketing,Spare parts,S25,3952.6
+PO01581,Production,IT hardware,S02,14668.98
+PO01582,Maintenance,Office,S04,564.53
+PO01583,Marketing,Raw material,S12,3593.52
+PO01584,IT,Raw material,S19,6991.58
+PO01585,Maintenance,Raw material,S15,4769.14
+PO01586,Maintenance,Office,S21,115.1
+PO01587,Production,Raw material,S25,22134.29
+PO01588,IT,Spare parts,S19,2702.38
+PO01589,Maintenance,Spare parts,S14,2950.89
+PO01590,Production,Services,S09,1201.27
+PO01591,Marketing,Raw material,S14,15103.68
+PO01592,Production,Office,S07,548.07
+PO01593,IT,Raw material,S14,2497.8
+PO01594,Production,Office,S02,118.61
+PO01595,Maintenance,IT hardware,S20,2030.84
+PO01596,Marketing,Spare parts,S03,1061.25
+PO01597,Logistics,Raw material,S13,11122.41
+PO01598,Maintenance,Raw material,S12,15770.31
+PO01599,Logistics,Spare parts,S18,2049.45
+PO01600,Marketing,IT hardware,S06,6875.18
+PO01601,Production,Raw material,S10,10861.93
+PO01602,IT,Services,S07,15506.9
+PO01603,IT,Raw material,S13,3611.88
+PO01604,IT,Office,S08,704.98
+PO01605,Maintenance,Raw material,S01,16405.83
+PO01606,Logistics,Spare parts,S19,2576.71
+PO01607,Marketing,Spare parts,S18,1382.42
+PO01608,Production,Spare parts,S11,3726.68
+PO01609,Marketing,Raw material,S23,14358.14
+PO01610,Marketing,Services,S08,23136.3
+PO01611,Logistics,Services,S19,7009.45
+PO01612,Production,Spare parts,S07,2402.31
+PO01613,Logistics,Raw material,S14,5417.47
+PO01614,Maintenance,Raw material,S21,21907.28
+PO01615,IT,Raw material,S22,8512.35
+PO01616,Marketing,Raw material,S20,2343.02
+PO01617,IT,Services,S09,26971.01
+PO01618,Logistics,Office,S18,497.18
+PO01619,IT,Spare parts,S05,3034.35
+PO01620,Marketing,Services,S23,7510.93
+PO01621,Maintenance,Spare parts,S01,698.2
+PO01622,IT,IT hardware,S18,1355.39
+PO01623,Marketing,Raw material,S15,12172.49
+PO01624,Logistics,Raw material,S20,17609.0
+PO01625,Maintenance,Spare parts,S14,2370.29
+PO01626,Production,Services,S01,20139.92
+PO01627,IT,Services,S09,19514.47
+PO01628,IT,Services,S09,16022.67
+PO01629,Production,Raw material,S08,18668.07
+PO01630,Production,Raw material,S03,15169.31
+PO01631,Maintenance,Raw material,S02,12340.8
+PO01632,Maintenance,IT hardware,S10,7036.5
+PO01633,Production,Spare parts,S10,548.81
+PO01634,IT,Spare parts,S14,2280.85
+PO01635,IT,Office,S19,187.62
+PO01636,IT,Services,S02,28489.25
+PO01637,Logistics,Spare parts,S11,3113.02
+PO01638,Logistics,Office,S07,788.31
+PO01639,Logistics,Office,S19,310.91
+PO01640,Logistics,Raw material,S22,13499.69
+PO01641,Maintenance,Raw material,S10,16135.42
+PO01642,IT,Raw material,S02,15595.03
+PO01643,IT,Raw material,S19,21698.77
+PO01644,Marketing,Office,S25,216.48
+PO01645,IT,Raw material,S07,4103.3
+PO01646,Production,Raw material,S14,4464.28
+PO01647,Marketing,Raw material,S06,19925.79
+PO01648,Logistics,Services,S23,2974.18
+PO01649,Production,Spare parts,S15,430.96
+PO01650,Maintenance,Spare parts,S20,3970.71
+PO01651,Maintenance,Spare parts,S05,2145.22
+PO01652,Production,Raw material,S14,24710.22
+PO01653,IT,Raw material,S02,14676.16
+PO01654,Production,Raw material,S09,21536.97
+PO01655,IT,IT hardware,S01,10020.14
+PO01656,Logistics,Raw material,S20,10806.76
+PO01657,Logistics,Raw material,S19,9899.34
+PO01658,Maintenance,Raw material,S07,8798.96
+PO01659,IT,Raw material,S09,19272.53
+PO01660,Maintenance,Raw material,S18,7465.9
+PO01661,Logistics,IT hardware,S17,11734.76
+PO01662,Marketing,Spare parts,S21,1639.78
+PO01663,Production,Spare parts,S20,3645.48
+PO01664,Maintenance,Raw material,S15,12569.08
+PO01665,Maintenance,Raw material,S09,18421.1
+PO01666,Production,Office,S22,643.17
+PO01667,Production,Raw material,S09,9909.13
+PO01668,Maintenance,Office,S09,474.64
+PO01669,Maintenance,IT hardware,S06,5011.49
+PO01670,Production,Office,S05,552.08
+PO01671,IT,Raw material,S04,13819.16
+PO01672,IT,Raw material,S16,21041.0
+PO01673,Production,Office,S23,112.03
+PO01674,Logistics,Services,S09,18425.14
+PO01675,Production,Raw material,S09,21468.11
+PO01676,Maintenance,Spare parts,S20,3969.22
+PO01677,Marketing,Raw material,S09,18973.79
+PO01678,Logistics,Services,S06,27969.52
+PO01679,Production,Office,S20,147.25
+PO01680,Production,Spare parts,S20,3944.91
+PO01681,IT,Raw material,S15,19931.92
+PO01682,IT,Spare parts,S08,3340.32
+PO01683,Production,Raw material,S13,10612.41
+PO01684,Marketing,Services,S13,29031.64
+PO01685,Logistics,Office,S01,438.47
+PO01686,Maintenance,Services,S14,6672.9
+PO01687,Logistics,Office,S10,529.43
+PO01688,Logistics,Office,S03,388.59
+PO01689,Production,Services,S08,3967.25
+PO01690,Production,Office,S19,458.47
+PO01691,Logistics,Raw material,S03,18821.96
+PO01692,Maintenance,Office,S20,388.81
+PO01693,Logistics,IT hardware,S21,10106.18
+PO01694,Logistics,Spare parts,S19,2377.75
+PO01695,Production,Spare parts,S15,1078.58
+PO01696,Production,Spare parts,S17,1712.04
+PO01697,Logistics,Raw material,S21,10635.58
+PO01698,Production,Services,S01,8962.77
+PO01699,IT,IT hardware,S16,880.31
+PO01700,Logistics,Services,S14,4620.99
+PO01701,Logistics,IT hardware,S11,10670.38
+PO01702,IT,Office,S06,529.52
+PO01703,Production,Spare parts,S21,890.62
+PO01704,Maintenance,Services,S18,16260.37
+PO01705,Logistics,Raw material,S24,5733.36
+PO01706,Maintenance,IT hardware,S13,14511.06
+PO01707,IT,Raw material,S18,14611.39
+PO01708,Marketing,Raw material,S04,19364.84
+PO01709,IT,Raw material,S08,21689.75
+PO01710,Production,Spare parts,S15,1040.46
+PO01711,Maintenance,Raw material,S14,12785.59
+PO01712,Marketing,Raw material,S14,24173.61
+PO01713,IT,Raw material,S15,22359.26
+PO01714,Marketing,Office,S17,389.96
+PO01715,IT,Office,S04,335.13
+PO01716,Marketing,IT hardware,S15,8698.7
+PO01717,Logistics,IT hardware,S03,8559.48
+PO01718,Production,IT hardware,S12,7949.83
+PO01719,Logistics,Raw material,S22,8275.37
+PO01720,Logistics,Spare parts,S25,1703.05
+PO01721,IT,IT hardware,S04,2603.84
+PO01722,Logistics,Spare parts,S14,900.71
+PO01723,Production,Raw material,S02,24429.45
+PO01724,Marketing,Office,S23,203.39
+PO01725,IT,Office,S17,388.49
+PO01726,Production,Spare parts,S06,522.06
+PO01727,IT,Spare parts,S18,790.49
+PO01728,Production,Spare parts,S13,3180.39
+PO01729,Production,Raw material,S15,9625.69
+PO01730,Marketing,Spare parts,S22,2015.66
+PO01731,Maintenance,Spare parts,S16,1150.07
+PO01732,Logistics,Office,S06,737.1
+PO01733,IT,Raw material,S19,5675.76
+PO01734,Maintenance,Raw material,S05,20775.38
+PO01735,Maintenance,Raw material,S17,4218.98
+PO01736,Logistics,Spare parts,S05,2712.55
+PO01737,Logistics,Services,S16,26898.6
+PO01738,Marketing,Services,S11,3057.35
+PO01739,Logistics,Raw material,S24,15691.24
+PO01740,Maintenance,Raw material,S17,2516.94
+PO01741,Logistics,Raw material,S08,12100.36
+PO01742,Logistics,Raw material,S17,23314.9
+PO01743,Maintenance,IT hardware,S16,11574.63
+PO01744,IT,Raw material,S15,23687.35
+PO01745,IT,Spare parts,S07,3157.47
+PO01746,Production,IT hardware,S15,5966.19
+PO01747,IT,Raw material,S17,16593.99
+PO01748,Production,Office,S16,583.87
+PO01749,Marketing,Raw material,S25,12175.94
+PO01750,Production,IT hardware,S23,6727.53
+PO01751,Marketing,Spare parts,S07,2060.58
+PO01752,IT,Spare parts,S03,3005.01
+PO01753,Maintenance,Services,S11,21057.15
+PO01754,Marketing,Raw material,S13,9475.14
+PO01755,Logistics,IT hardware,S03,3558.71
+PO01756,Logistics,Services,S20,20972.67
+PO01757,Logistics,Office,S24,105.03
+PO01758,Maintenance,Services,S23,19961.73
+PO01759,Maintenance,Services,S23,24484.84
+PO01760,Marketing,Spare parts,S05,2962.05
+PO01761,Production,Raw material,S16,9996.39
+PO01762,Marketing,Spare parts,S23,1262.92
+PO01763,Marketing,Raw material,S07,20567.73
+PO01764,Marketing,Office,S15,670.87
+PO01765,Production,Services,S25,22475.96
+PO01766,Production,Services,S11,2102.91
+PO01767,Production,Services,S14,3517.13
+PO01768,Maintenance,IT hardware,S14,2178.59
+PO01769,Marketing,IT hardware,S14,12200.12
+PO01770,Marketing,IT hardware,S03,9955.95
+PO01771,Maintenance,Raw material,S12,10423.45
+PO01772,Maintenance,Raw material,S13,24178.73
+PO01773,Production,Raw material,S18,6249.82
+PO01774,Logistics,Raw material,S01,22921.79
+PO01775,Marketing,Services,S04,6566.48
+PO01776,Logistics,Office,S24,178.32
+PO01777,Production,Raw material,S06,23419.94
+PO01778,IT,Spare parts,S20,611.83
+PO01779,IT,Spare parts,S08,2744.08
+PO01780,Maintenance,Raw material,S24,10023.55
+PO01781,Logistics,IT hardware,S08,5223.55
+PO01782,Maintenance,Raw material,S13,23136.28
+PO01783,Logistics,Spare parts,S23,1679.24
+PO01784,Production,Raw material,S06,18386.33
+PO01785,Maintenance,Raw material,S01,3769.09
+PO01786,Marketing,Raw material,S19,15855.84
+PO01787,Marketing,IT hardware,S17,12043.4
+PO01788,Maintenance,IT hardware,S09,5800.7
+PO01789,Production,Spare parts,S18,322.26
+PO01790,Maintenance,Raw material,S15,21019.88
+PO01791,Maintenance,Spare parts,S15,1280.66
+PO01792,Production,Spare parts,S16,2390.62
+PO01793,Logistics,IT hardware,S13,7196.24
+PO01794,Logistics,Spare parts,S09,645.06
+PO01795,Logistics,Spare parts,S21,2886.9
+PO01796,IT,Spare parts,S23,311.41
+PO01797,IT,Office,S15,271.91
+PO01798,Production,Office,S25,611.16
+PO01799,Logistics,Services,S24,2635.69
+PO01800,IT,Services,S08,26006.74
+PO01801,Logistics,Raw material,S24,18017.57
+PO01802,Marketing,IT hardware,S08,14246.33
+PO01803,Logistics,Office,S02,642.87
+PO01804,IT,Spare parts,S13,2543.69
+PO01805,IT,Services,S13,27549.08
+PO01806,IT,Spare parts,S04,355.65
+PO01807,Logistics,Raw material,S20,24150.2
+PO01808,IT,Spare parts,S13,1042.39
+PO01809,IT,Raw material,S13,10190.64
+PO01810,Logistics,IT hardware,S15,11392.0
+PO01811,Marketing,Services,S17,10256.07
+PO01812,Production,Office,S15,415.69
+PO01813,Production,Spare parts,S09,3982.24
+PO01814,Marketing,Raw material,S02,14078.61
+PO01815,IT,Spare parts,S13,1590.59
+PO01816,Production,Raw material,S11,23244.64
+PO01817,Production,Office,S09,625.94
+PO01818,Logistics,Raw material,S07,12274.83
+PO01819,Production,Office,S11,242.72
+PO01820,Marketing,Raw material,S03,4712.94
+PO01821,Maintenance,Raw material,S22,17568.69
+PO01822,Production,Raw material,S03,17135.83
+PO01823,Logistics,Office,S04,292.08
+PO01824,Marketing,Office,S19,603.31
+PO01825,Logistics,IT hardware,S15,5711.34
+PO01826,Logistics,Office,S21,485.93
+PO01827,Maintenance,Raw material,S06,21645.82
+PO01828,Marketing,Services,S09,29442.37
+PO01829,Production,Services,S07,24608.38
+PO01830,Marketing,Raw material,S20,20243.38
+PO01831,Logistics,Spare parts,S19,876.34
+PO01832,Logistics,Spare parts,S15,2714.93
+PO01833,Production,Spare parts,S12,727.66
+PO01834,IT,Spare parts,S09,3026.85
+PO01835,Production,Office,S24,106.85
+PO01836,Maintenance,Office,S10,122.6
+PO01837,IT,Raw material,S24,20198.88
+PO01838,Maintenance,Services,S21,15537.05
+PO01839,Maintenance,Raw material,S05,4804.26
+PO01840,Logistics,Spare parts,S04,2225.48
+PO01841,Logistics,Services,S18,24990.61
+PO01842,Marketing,Spare parts,S01,1226.48
+PO01843,Production,Raw material,S16,3256.73
+PO01844,Marketing,IT hardware,S12,14962.32
+PO01845,Logistics,Raw material,S14,12985.19
+PO01846,Logistics,Services,S08,14961.77
+PO01847,Maintenance,Services,S22,1233.12
+PO01848,Logistics,Raw material,S20,6378.7
+PO01849,Logistics,IT hardware,S20,10122.15
+PO01850,Production,Office,S03,227.74
+PO01851,Marketing,IT hardware,S14,4681.8
+PO01852,Logistics,Services,S22,28952.45
+PO01853,Maintenance,IT hardware,S12,7069.52
+PO01854,IT,IT hardware,S14,11789.41
+PO01855,Logistics,Spare parts,S05,2796.25
+PO01856,Maintenance,Services,S15,29768.7
+PO01857,Logistics,Office,S14,77.51
+PO01858,IT,Office,S15,57.55
+PO01859,IT,Office,S11,730.25
+PO01860,IT,Raw material,S22,17553.66
+PO01861,Maintenance,Office,S06,159.97
+PO01862,Maintenance,Spare parts,S10,3894.71
+PO01863,Maintenance,Office,S12,633.27
+PO01864,Maintenance,Office,S23,178.24
+PO01865,Maintenance,Office,S09,676.15
+PO01866,Logistics,Raw material,S25,17315.93
+PO01867,Production,Raw material,S19,12087.69
+PO01868,Logistics,IT hardware,S09,13620.89
+PO01869,Maintenance,Raw material,S21,14587.39
+PO01870,Logistics,Spare parts,S08,1675.44
+PO01871,Maintenance,Spare parts,S04,2065.4
+PO01872,IT,Raw material,S16,7611.62
+PO01873,Marketing,Office,S22,152.56
+PO01874,IT,Raw material,S13,16666.64
+PO01875,IT,Spare parts,S13,2783.2
+PO01876,Production,Office,S12,778.14
+PO01877,IT,IT hardware,S16,5072.16
+PO01878,Maintenance,Spare parts,S15,886.53
+PO01879,Marketing,Services,S14,8857.17
+PO01880,Marketing,Office,S09,602.46
+PO01881,Marketing,Spare parts,S20,3187.35
+PO01882,Logistics,Raw material,S10,19319.79
+PO01883,Marketing,Services,S02,21949.27
+PO01884,Marketing,Services,S04,3426.68
+PO01885,Logistics,Raw material,S07,20946.54
+PO01886,IT,Raw material,S22,3703.5
+PO01887,Production,Spare parts,S13,1894.73
+PO01888,Logistics,Services,S09,26606.61
+PO01889,Maintenance,Spare parts,S08,3945.29
+PO01890,Maintenance,Raw material,S14,3047.66
+PO01891,Maintenance,Raw material,S07,3442.41
+PO01892,Logistics,Services,S08,19955.52
+PO01893,Maintenance,Raw material,S14,17727.96
+PO01894,IT,IT hardware,S21,4665.84
+PO01895,Production,Spare parts,S11,202.19
+PO01896,Marketing,Services,S21,19012.13
+PO01897,IT,Spare parts,S03,3135.22
+PO01898,Maintenance,Raw material,S03,16152.38
+PO01899,Marketing,Spare parts,S08,1610.75
+PO01900,IT,Services,S22,11520.89
+PO01901,Marketing,IT hardware,S14,4900.21
+PO01902,Logistics,IT hardware,S06,5062.75
+PO01903,Maintenance,IT hardware,S18,12698.94
+PO01904,Production,Spare parts,S18,3701.79
+PO01905,Maintenance,IT hardware,S21,1391.13
+PO01906,Marketing,Raw material,S21,23323.66
+PO01907,IT,Services,S24,4857.87
+PO01908,Logistics,Office,S21,621.27
+PO01909,Logistics,Spare parts,S16,3351.0
+PO01910,Marketing,Raw material,S23,24224.72
+PO01911,IT,Services,S05,4484.59
+PO01912,Marketing,Raw material,S23,11257.58
+PO01913,Maintenance,Office,S23,243.81
+PO01914,Maintenance,Office,S05,324.91
+PO01915,Logistics,Services,S22,12943.27
+PO01916,Marketing,Raw material,S19,21956.25
+PO01917,Marketing,Office,S09,739.0
+PO01918,Maintenance,Raw material,S18,23139.31
+PO01919,Maintenance,Office,S03,52.89
+PO01920,Marketing,Raw material,S19,21465.61
+PO01921,Production,Raw material,S20,6730.96
+PO01922,IT,IT hardware,S20,3429.35
+PO01923,Marketing,Raw material,S20,11096.95
+PO01924,Marketing,IT hardware,S02,12844.87
+PO01925,Marketing,Raw material,S03,9962.07
+PO01926,Marketing,Office,S05,400.14
+PO01927,Maintenance,IT hardware,S08,14675.72
+PO01928,Marketing,Office,S10,719.58
+PO01929,Marketing,Raw material,S23,10538.86
+PO01930,Maintenance,Spare parts,S12,2760.22
+PO01931,IT,Spare parts,S06,3014.25
+PO01932,Maintenance,Spare parts,S25,2027.53
+PO01933,Maintenance,IT hardware,S07,1399.33
+PO01934,IT,Office,S22,386.74
+PO01935,Maintenance,Spare parts,S13,1166.32
+PO01936,Marketing,Raw material,S06,20530.74
+PO01937,Marketing,Office,S09,108.25
+PO01938,Maintenance,Spare parts,S20,3389.72
+PO01939,IT,Spare parts,S01,3891.25
+PO01940,Logistics,Office,S16,63.86
+PO01941,Logistics,IT hardware,S07,4458.27
+PO01942,Maintenance,Spare parts,S19,3051.23
+PO01943,Logistics,Spare parts,S10,1576.98
+PO01944,Maintenance,Raw material,S01,16131.13
+PO01945,Production,Raw material,S08,12663.14
+PO01946,Logistics,Spare parts,S13,3755.2
+PO01947,Marketing,Services,S07,9182.68
+PO01948,Marketing,Raw material,S22,21952.38
+PO01949,Marketing,Spare parts,S23,410.96
+PO01950,IT,Spare parts,S02,3067.7
+PO01951,Marketing,IT hardware,S16,5582.64
+PO01952,IT,Raw material,S23,13645.78
+PO01953,Logistics,IT hardware,S22,11045.44
+PO01954,Production,Spare parts,S13,3608.31
+PO01955,IT,Services,S02,23598.01
+PO01956,IT,Raw material,S23,6256.44
+PO01957,Logistics,Raw material,S24,15289.57
+PO01958,Marketing,IT hardware,S07,14904.79
+PO01959,IT,Services,S24,18458.3
+PO01960,Marketing,Services,S16,16929.21
+PO01961,IT,Services,S03,1237.29
+PO01962,Production,Services,S16,6146.13
+PO01963,IT,Spare parts,S20,3543.26
+PO01964,Logistics,Raw material,S22,21565.4
+PO01965,Logistics,IT hardware,S11,14782.55
+PO01966,Production,Raw material,S06,19405.82
+PO01967,Logistics,IT hardware,S06,5986.25
+PO01968,IT,Raw material,S10,21302.92
+PO01969,Maintenance,Raw material,S12,23010.26
+PO01970,Marketing,Services,S04,3653.76
+PO01971,IT,Spare parts,S24,2996.38
+PO01972,Maintenance,Raw material,S14,23220.93
+PO01973,Logistics,IT hardware,S11,14081.78
+PO01974,Production,Services,S08,1947.21
+PO01975,Maintenance,Services,S11,27024.6
+PO01976,Maintenance,Raw material,S08,11226.74
+PO01977,Maintenance,Raw material,S20,5084.87
+PO01978,IT,Services,S20,6926.92
+PO01979,Marketing,Raw material,S10,10636.34
+PO01980,Production,Spare parts,S22,3918.74
+PO01981,IT,Raw material,S03,12102.73
+PO01982,IT,Office,S20,456.63
+PO01983,IT,Services,S22,4828.88
+PO01984,IT,Raw material,S23,15073.35
+PO01985,Marketing,Raw material,S07,3857.6
+PO01986,Logistics,Office,S24,602.96
+PO01987,IT,IT hardware,S17,13577.58
+PO01988,Maintenance,Raw material,S03,2538.75
+PO01989,Maintenance,Spare parts,S03,1066.6
+PO01990,Maintenance,IT hardware,S13,11723.19
+PO01991,Maintenance,Services,S12,25010.86
+PO01992,Production,Services,S11,6204.25
+PO01993,Maintenance,Spare parts,S20,2449.63
+PO01994,Marketing,Spare parts,S14,3320.79
+PO01995,Logistics,Spare parts,S10,1796.44
+PO01996,Logistics,Raw material,S07,5039.6
+PO01997,Logistics,Services,S07,12793.07
+PO01998,Marketing,Raw material,S13,17473.0
+PO01999,IT,Raw material,S24,16861.07
+PO02000,IT,Spare parts,S13,3953.52
