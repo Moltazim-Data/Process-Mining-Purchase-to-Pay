@@ -1,5 +1,7 @@
 # Process Mining Case Study – Purchase-to-Pay
 
+[![tests](https://github.com/Moltazim-Data/process-mining-purchase-to-pay/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/process-mining-purchase-to-pay/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > Practice project: finding out **how a purchasing process really runs** from the event log of an ERP system – variants, bottlenecks, rework, maverick buying and lost cash discounts – and turning it into concrete improvements. Done in Python (pandas + Graphviz), the same method that tools like Celonis or Power Automate Process Mining use.
 
 Fictional Austrian manufacturing SME · 2,000 purchase orders in 2025 · 14,158 events · synthetic data with realistic, planted problems.
@@ -39,6 +41,9 @@ pytest -q
 ```
 
 **Tech:** Python · pandas · Graphviz · matplotlib · pytest · Power BI (DAX)
+
+## License
+MIT – see [LICENSE](LICENSE). Sample data only.
 
 ---
 
